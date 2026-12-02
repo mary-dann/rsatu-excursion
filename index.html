@@ -328,6 +328,165 @@
       </div>
     </section>
 
+
+    <!-- Календарь мероприятий -->
+    <section class="calendar" id="calendar" aria-label="Мероприятия">
+        <div class="calendar__container">
+        
+        <div class="calendar__header">
+          <h2 class="calendar__title">Календарь мероприятий</h2>
+          <p class="calendar__subtitle">
+            Выберите удобную дату и запишитесь на экскурсию.
+          </p>
+        </div>
+
+        <div class="calendar__interactive">
+      
+      <!-- информация о выбранном мероприятии -->
+      <div class="calendar__event-display">
+        <div class="calendar__event-empty">
+          <p class="calendar__event-empty-text">Выберите дату в календаре, чтобы увидеть мероприятие</p>
+        </div>
+        
+        <div class="calendar__event-info" style="display: none;">
+          <div class="calendar__event-date">
+            <span class="calendar__event-day">DD</span>
+            <span class="calendar__event-month">месяца</span>
+          </div>
+          <div class="calendar__event-tag">Категория</div>
+          <h3 class="calendar__event-title">Название мероприятия</h3>
+          <div class="calendar__event-meta">
+            <span class="calendar__event-time">Время</span>
+            <span class="calendar__event-dot">•</span>
+            <span class="calendar__event-location">Место</span>
+          </div>
+          <p class="calendar__event-desc">Описание мероприятия.</p>
+          <div class="calendar__event-footer">
+            <span class="calendar__event-status">Есть места</span>
+            <a href="#signup" class="calendar__event-btn">Записаться</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="calendar__widget">
+        <div class="calendar__widget-header">
+          <button class="calendar__widget-btn calendar__widget-btn--prev" type="button" aria-label="Предыдущий месяц">
+            ←
+          </button>
+          <h3 class="calendar__widget-title">Декабрь 2026</h3>
+          <button class="calendar__widget-btn calendar__widget-btn--next" type="button" aria-label="Следующий месяц">
+            →
+          </button>
+        </div>
+
+        <div class="calendar__widget-days">
+          <div class="calendar__weekday">Пн</div>
+          <div class="calendar__weekday">Вт</div>
+          <div class="calendar__weekday">Ср</div>
+          <div class="calendar__weekday">Чт</div>
+          <div class="calendar__weekday">Пт</div>
+          <div class="calendar__weekday">Сб</div>
+          <div class="calendar__weekday">Вс</div>
+        </div>
+
+        <div class="calendar__widget-grid" id="calendarGrid">
+          <!-- Дни -->
+        </div>
+      </div>
+
+    </div>
+
+        <div class="calendar__grid">
+          
+          <article class="calendar-card">
+            <div class="calendar-card__date">
+              <span class="calendar-card__day">DD</span>
+              <span class="calendar-card__month">месяца</span>
+            </div>
+            <div class="calendar-card__content">
+              <div class="calendar-card__tag">Категория</div>
+              <h3 class="calendar-card__title">Название мероприятия</h3>
+              <div class="calendar-card__meta">
+                <span class="calendar-card__time">Время</span>
+                <span class="calendar-card__dot">•</span>
+                <span class="calendar-card__location">Место</span>
+              </div>
+              <p class="calendar-card__desc">Краткое описание мероприятия</p>
+              <div class="calendar-card__footer">
+                <span class="calendar-card__status calendar-card__status--ok">Есть места</span>
+                <a href="#signup" class="calendar-card__btn">Записаться</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="calendar-card">
+            <div class="calendar-card__date">
+              <span class="calendar-card__day">DD</span>
+              <span class="calendar-card__month">месяца</span>
+            </div>
+            <div class="calendar-card__content">
+              <div class="calendar-card__tag">Категория</div>
+              <h3 class="calendar-card__title">Название мероприятия</h3>
+              <div class="calendar-card__meta">
+                <span class="calendar-card__time">Время</span>
+                <span class="calendar-card__dot">•</span>
+                <span class="calendar-card__location">Место</span>
+              </div>
+              <p class="calendar-card__desc">Краткое описание мероприятия.</p>
+              <div class="calendar-card__footer">
+                <span class="calendar-card__status calendar-card__status--ok">Есть места</span>
+                <a href="#signup" class="calendar-card__btn">Записаться</a>
+              </div>
+            </div>
+          </article>
+
+           <article class="calendar-card">
+            <div class="calendar-card__date">
+              <span class="calendar-card__day">DD</span>
+              <span class="calendar-card__month">месяца</span>
+            </div>
+            <div class="calendar-card__content">
+              <div class="calendar-card__tag">Категория</div>
+              <h3 class="calendar-card__title">Название мероприятия</h3>
+              <div class="calendar-card__meta">
+                <span class="calendar-card__time">Время</span>
+                <span class="calendar-card__dot">•</span>
+                <span class="calendar-card__location">Место</span>
+              </div>
+              <p class="calendar-card__desc">Краткое описание мероприятия.</p>
+              <div class="calendar-card__footer">
+                <span class="calendar-card__status calendar-card__status--ok">Есть места</span>
+                <a href="#signup" class="calendar-card__btn">Записаться</a>
+              </div>
+            </div>
+          </article>
+
+           <article class="calendar-card">
+            <div class="calendar-card__date">
+              <span class="calendar-card__day">DD</span>
+              <span class="calendar-card__month">месяца</span>
+            </div>
+            <div class="calendar-card__content">
+              <div class="calendar-card__tag">Категория</div>
+              <h3 class="calendar-card__title">Название мероприятия</h3>
+              <div class="calendar-card__meta">
+                <span class="calendar-card__time">Время</span>
+                <span class="calendar-card__dot">•</span>
+                <span class="calendar-card__location">Место</span>
+              </div>
+              <p class="calendar-card__desc">Краткое описание мероприятия.</p>
+              <div class="calendar-card__footer">
+                <span class="calendar-card__status calendar-card__status--ok">Есть места</span>
+                <a href="#signup" class="calendar-card__btn">Записаться</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+      
+
     <!-- фото с мероприятий -->
     <section class="filmstrip" id="gallery" aria-label="Фото с прошлых экскурсий">
       <div class="filmstrip__header">
@@ -397,7 +556,7 @@
     </section>
 
     
-    
+    <!--
     <section class="signup" id="signup" aria-label="Запись на экскурсию">
       <div class="signup__container">
         
@@ -545,7 +704,7 @@
         </form>
       </div>
     </section>
-
+  -->
 
   </main>
 
