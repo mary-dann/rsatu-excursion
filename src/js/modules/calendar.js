@@ -11,7 +11,6 @@ export const initInteractiveCalendar = () => {
       time: '10:00',
       location: 'Главный корпус',
       desc: 'описание',
-      status: 'Мало мест',
       statusClass: 'calendar-card__status--few'
     },
     {
@@ -22,7 +21,6 @@ export const initInteractiveCalendar = () => {
       time: '14:00',
       location: 'Лаборатория «Образ»',
       desc: 'описание',
-      status: 'Есть места',
       statusClass: 'calendar-card__status--ok'
     },
     {
@@ -33,7 +31,6 @@ export const initInteractiveCalendar = () => {
       time: '11:00',
       location: 'Актовый зал',
       desc: 'описание',
-      status: 'Есть места',
       statusClass: 'calendar-card__status--ok'
     },
     {
@@ -44,7 +41,6 @@ export const initInteractiveCalendar = () => {
       time: '10:00',
       location: 'Лаборатория «Дронлаб»',
       desc: 'описание',
-      status: 'Есть места',
       statusClass: 'calendar-card__status--ok'
     },
     {
@@ -55,7 +51,6 @@ export const initInteractiveCalendar = () => {
       time: '15:00',
       location: 'Актовый зал',
       desc: 'Вописание',
-      status: 'Есть места',
       statusClass: 'calendar-card__status--ok'
     }
   ];
@@ -67,39 +62,41 @@ export const initInteractiveCalendar = () => {
 
   // генерация карточек
   const renderCards = () => {
-    calendarGrid.innerHTML = '';
+  calendarGrid.innerHTML = '';
 
-    events.forEach(event => {
-      const [, month, day] = event.date.split('-').map(Number);
-      
-      const card = document.createElement('article');
-      card.className = 'calendar-card';
-      card.innerHTML = `
-        <div class="calendar-card__date calendar-card__date--${event.category}">
-          <span class="calendar-card__day">${String(day).padStart(2, '0')}</span>
-          <span class="calendar-card__month">${monthNames[month - 1]}</span>
-        </div>
-        <div class="calendar-card__content">
-          <div class="calendar-card__tag">${event.tag}</div>
-          <h3 class="calendar-card__title">${event.title}</h3>
-          <div class="calendar-card__meta">
-            <span class="calendar-card__time">${event.time}</span>
-            <span class="calendar-card__dot">•</span>
-            <span class="calendar-card__location">${event.location}</span>
-          </div>
-          <p class="calendar-card__desc">${event.desc}</p>
-          <div class="calendar-card__footer">
-            <span class="calendar-card__status ${event.statusClass}">${event.status}</span>
-            <a href="#signup" class="calendar-card__btn">Записаться</a>
-          </div>
-        </div>
-      `;
-      
-      calendarGrid.appendChild(card);
-    });
+  events.forEach(event => {
+    const [, month, day] = event.date.split('-').map(Number);
+    
+    const card = document.createElement('article');
+    card.className = `calendar-card calendar-card--${event.category}`;
+    card.innerHTML = `
+      <div class="calendar-card__sidebar calendar-card__sidebar--${event.category}">
+        <span class="calendar-card__category">${event.tag}</span>
+      </div>
 
-    console.log('Карточки сгенерированы:', events.length);
-  };
+      <div class="calendar-card__content">
+        <div class="calendar-card__meta">
+          <span class="calendar-card__date-inline">${String(day).padStart(2, '0')}</span> 
+          ${monthNames[month - 1]}
+          <span class="calendar-card__dot">•</span>
+          <span class="calendar-card__time">${event.time}</span>
+          <span class="calendar-card__dot">•</span>
+          
+        </div>
+        <span class="calendar-card__location">${event.location}</span>
+        
+        <h3 class="calendar-card__title">${event.title}</h3>
+        <p class="calendar-card__desc">${event.desc}</p>
+        <div class="calendar-card__footer">
+          <a href="#signup" class="calendar-card__btn">Записаться</a>
+        </div>
+      </div>
+    `;
+    
+    calendarGrid.appendChild(card);
+  });
+
+};
 
   renderCards();
 };
