@@ -7,9 +7,12 @@
     @apply max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8;
   }
 
-  /* Шапка блока */
   .calendar__header {
     @apply mb-12 text-center;
+  }
+
+  .calendar__label {
+    @apply font-mono text-xs uppercase tracking-[0.2em] text-brand-teal mb-3;
   }
 
   .calendar__title {
@@ -20,7 +23,6 @@
     @apply font-sans text-lg text-gray-600 leading-relaxed;
   }
 
-  /* 3 в ряд на десктопе, 2 на планшетах, 1 на мобильных */
   .calendar__grid {
     @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6;
   }
@@ -30,19 +32,29 @@
            rounded-xl overflow-hidden shadow-sm 
            hover:shadow-xl hover:-translate-y-1 
            transition-all duration-300 flex flex-col;
+    aspect-ratio: 1;
   }
 
-  /* Блок с датой */
   .calendar-card__date {
-    @apply bg-brand-dark text-white p-4 flex items-baseline gap-2;
+    @apply text-white p-4 flex items-baseline gap-2;
+    background-color: #091D50;
   }
+
+  /* Цвета шапки по категориям */
+  .calendar-card__date--excursion { @apply bg-brand-blue; }
+  .calendar-card__date--masterclass { @apply bg-brand-red; }
+  .calendar-card__date--lecture {  @apply bg-brand-teal; }
+  .calendar-card__date--parents { @apply bg-brand-dark; }
+  .calendar-card__date--meeting { background-color: #f97316; }
+  .calendar-card__date--competition { background-color: #dc2626; }
+  .calendar-card__date--festival { background-color: #ca8a04; }
 
   .calendar-card__day {
     @apply font-mono text-4xl font-bold leading-none;
   }
 
   .calendar-card__month {
-    @apply font-mono text-sm uppercase tracking-wider text-brand-light/80;
+    @apply font-mono text-sm uppercase tracking-wider text-white/80;
   }
 
   /* Контент карточки */
@@ -54,7 +66,6 @@
     @apply font-mono text-[10px] uppercase tracking-widest text-brand-blue font-bold mb-3;
   }
 
-  /* Заголовок: обрезается до 2 строк */
   .calendar-card__title {
     @apply font-sans text-xl font-bold text-brand-dark mb-3 leading-snug;
     display: -webkit-box;
@@ -63,7 +74,6 @@
     overflow: hidden;
   }
 
-  /* Мета-информация */
   .calendar-card__meta {
     @apply font-mono text-sm text-gray-500 mb-4 flex items-center gap-2;
   }
@@ -76,7 +86,6 @@
     @apply text-brand-light;
   }
 
-  /* Описание: обрезается до 3 строк и растягивается, прижимая подвал вниз */
   .calendar-card__desc {
     @apply font-sans text-sm text-gray-600 leading-relaxed mb-6 flex-1;
     display: -webkit-box;
@@ -107,160 +116,4 @@
            text-brand-dark hover:text-brand-blue 
            no-underline transition-colors duration-200;
   }
-
-  /* Интерактивный календарь*/
-.calendar__interactive {
-  @apply grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12;
-}
-
-/* отображение мероприятия */
-.calendar__event-display {
-  @apply bg-brand-light/30 rounded-2xl p-8 flex items-center justify-center;
-  min-height: 400px;
-}
-
-.calendar__event-empty {
-  @apply text-center;
-}
-
-.calendar__event-empty-text {
-  @apply font-sans text-lg text-gray-500;
-}
-
-.calendar__event-info {
-  @apply w-full;
-}
-
-.calendar__event-date {
-  @apply flex items-baseline gap-2 mb-4;
-}
-
-.calendar__event-day {
-  @apply font-mono text-6xl font-bold text-brand-dark leading-none;
-}
-
-.calendar__event-month {
-  @apply font-mono text-lg uppercase tracking-wider text-brand-teal;
-}
-
-.calendar__event-tag {
-  @apply font-mono text-xs uppercase tracking-widest text-brand-blue font-bold mb-3;
-}
-
-.calendar__event-title {
-  @apply font-sans text-2xl font-bold text-brand-dark mb-4 leading-snug;
-}
-
-.calendar__event-meta {
-  @apply font-mono text-sm text-gray-500 mb-4 flex items-center gap-2;
-}
-
-.calendar__event-time {
-  @apply font-bold text-brand-dark;
-}
-
-.calendar__event-dot {
-  @apply text-brand-light;
-}
-
-.calendar__event-desc {
-  @apply font-sans text-base text-gray-600 leading-relaxed mb-6;
-}
-
-.calendar__event-footer {
-  @apply flex items-center justify-between gap-4 pt-4 border-t border-brand-light/50;
-}
-
-.calendar__event-status {
-  @apply font-mono text-sm font-bold uppercase tracking-wide text-brand-teal;
-}
-
-.calendar__event-btn {
-  @apply font-mono text-sm font-bold uppercase tracking-wider 
-         bg-brand-teal text-white px-6 py-2 rounded-lg
-         hover:bg-brand-dark transition-colors duration-200
-         no-underline;
-}
-
-/* виджет календаря */
-.calendar__widget {
-  @apply bg-white border-2 border-brand-light/50 rounded-2xl p-6 shadow-sm;
-}
-
-.calendar__widget-header {
-  @apply flex items-center justify-between mb-6;
-}
-
-.calendar__widget-btn {
-  @apply w-10 h-10 flex items-center justify-center 
-         bg-brand-light/30 rounded-lg
-         hover:bg-brand-teal hover:text-white
-         transition-colors duration-200
-         text-brand-dark font-bold text-xl
-         cursor-pointer border-none;
-}
-
-.calendar__widget-title {
-  @apply font-mono text-xl font-bold text-brand-dark capitalize;
-}
-
-.calendar__widget-days {
-  @apply grid grid-cols-7 gap-2 mb-2;
-}
-
-.calendar__weekday {
-  @apply font-mono text-xs text-gray-500 text-center py-2;
-}
-
-.calendar__widget-grid {
-  @apply grid grid-cols-7 gap-2;
-}
-
-.calendar__day {
-  @apply aspect-square flex items-center justify-center
-         font-sans text-sm rounded-lg
-         cursor-pointer transition-all duration-200
-         border-2 border-transparent;
-}
-
-.calendar__day:hover {
-  @apply bg-brand-light/50 border-brand-light;
-}
-
-.calendar__day--empty {
-  @apply cursor-default;
-}
-
-.calendar__day--empty:hover {
-  @apply bg-transparent border-transparent;
-}
-
-.calendar__day--today {
-  @apply border-brand-teal font-bold;
-}
-
-.calendar__day--has-event {
-  @apply bg-brand-teal/20 text-brand-dark font-bold;
-}
-
-.calendar__day--has-event:hover {
-  @apply bg-brand-teal text-white;
-}
-
-.calendar__day--selected {
-  @apply bg-brand-teal text-white border-brand-teal;
-}
-
-/* Адаптивность */
-@media (max-width: 1024px) {
-  .calendar__interactive {
-    @apply grid-cols-1;
-  }
-
-  .calendar__event-display {
-    min-height: 300px;
-  }
-}
-
-
 }

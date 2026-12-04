@@ -1,4 +1,10 @@
 import '../styles/main.css';
+
+import flatpickr from 'flatpickr';
+import { Russian } from 'flatpickr/dist/l10n/ru.js';
+import 'flatpickr/dist/flatpickr.css';
+import { initInteractiveCalendar } from './modules/calendar.js';
+
 import { initLightbox } from './modules/lightbox.js';
 import { initFaqAccordion } from './modules/faq.js';
 import { initRevealAnimations } from './modules/reveal.js';
@@ -244,4 +250,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initLightbox();   
   initFaqAccordion();
   initRevealAnimations(); 
+  initInteractiveCalendar();
 });
