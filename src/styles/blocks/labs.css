@@ -11,11 +11,11 @@
   }
 
   .labs__header {
-    @apply mb-12 text-center mx-auto;
+    @apply mb-8 text-center mx-auto;
   }
 
   .labs__title {
-    @apply font-sans font-bold text-3xl sm:text-4xl md:text-5xl text-brand-dark leading-tight;
+    @apply font-sans font-bold text-3xl sm:text-4xl md:text-5xl text-brand-dark leading-tight uppercase;
   }
 
   .labs__subtitle {

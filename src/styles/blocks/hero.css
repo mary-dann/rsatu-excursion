@@ -22,8 +22,7 @@
   }
 
   .hero__title {
-    @apply font-sans font-bold text-5xl sm:text-6xl md:text-7xl lg:text-8xl 
-           text-white leading-[0.95] mb-8;
+    @apply font-sans font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white leading-[0.95] mb-8 uppercase;
   }
 
   .hero__subtitle {

@@ -1,35 +1,262 @@
-@layer components{
+@layer components {
   .about {
-    @apply w-full min-h-screen bg-white py-20 md:py-32 flex items-center rounded-b-[32px] mb-[-40px] relative z-20;
+    @apply w-full bg-white py-20 md:py-28;
   }
 
   .about__container {
-    @apply max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 w-full;
+    @apply max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8;
   }
 
-  .about__grid {
-    @apply grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-start;
-  }
-
-  .about__left {
-    @apply md:sticky md:top-32;
+  .about__header {
+    @apply text-center mb-20 mx-auto;
   }
 
   .about__title {
-    @apply font-sans font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl 
-           text-brand-dark leading-[1.05];
+    @apply font-sans font-bold text-4xl sm:text-5xl md:text-6xl text-brand-dark mb-6 leading-tight uppercase;
   }
 
-  .about__title-accent {
-    @apply text-brand-blue;
+  .about__subtitle {
+    @apply font-sans text-xl text-gray-600 leading-relaxed;
+  }
+
+  .about__split {
+    @apply grid grid-cols-1 lg:grid-cols-2 gap-16;
+  }
+
+  .about__path-title {
+    @apply font-sans text-3xl font-bold text-brand-teal mb-12 uppercase;
+  }
+
+  .about__steps {
+    @apply flex flex-col gap-10 mb-12;
+  }
+
+  .about__step {
+    @apply flex gap-6;
+  }
+
+  .about__step-num {
+    @apply font-sans text-4xl font-bold text-brand-teal/30 flex-shrink-0;
+    min-width: 60px;
+  }
+
+  .about__step-content {
+    @apply flex-1;
+  }
+
+  .about__step-title {
+    @apply font-sans text-2xl font-bold text-brand-dark mb-2;
+  }
+
+  .about__step-desc {
+    @apply font-sans text-lg text-gray-600 leading-relaxed;
+  }
+
+  .about__path-cta {
+    @apply inline-flex items-center gap-3 font-sans text-base font-bold 
+           text-brand-teal hover:text-brand-dark
+           no-underline transition-colors duration-200;
+  }
+
+  .about__path-arrow {
+    @apply transition-transform duration-200;
+  }
+
+  .about__path-cta:hover .about__path-arrow {
+    @apply translate-x-2;
   }
 
   .about__right {
-    @apply space-y-6;
+    @apply flex flex-col gap-12;
   }
 
-  .about__text {
-    @apply font-sans text-lg md:text-xl text-gray-700 leading-relaxed;
+  .about__stats {
+    @apply grid grid-cols-2 gap-8;
   }
 
+  .about__stat-num {
+    @apply font-sans text-6xl font-bold text-brand-teal mb-3 leading-none block;
+  }
+
+  .about__stat-label {
+    @apply font-sans text-base text-gray-600 leading-snug;
+  }
+
+  /* Блок приёмной комиссии */
+  .about__admission {
+    @apply pt-8 border-t-2 border-brand-light;
+  }
+
+  .about__admission-title {
+    @apply font-sans text-3xl font-bold text-brand-dark mb-4;
+  }
+
+  .about__admission-desc {
+    @apply font-sans text-lg text-gray-600 leading-relaxed mb-6;
+  }
+
+  .about__admission-btn {
+    @apply inline-flex items-center gap-3 font-sans text-base font-bold 
+           bg-brand-teal text-white px-8 py-4 rounded-xl
+           hover:bg-brand-dark
+           no-underline transition-all duration-200;
+  }
+ 
+
+  .about__admission-arrow {
+    @apply transition-transform duration-200;
+  }
+
+  .about__admission-btn:hover .about__admission-arrow {
+    @apply translate-x-2;
+  }
+
+  .about__partners {
+    @apply mt-20 pt-16 border-t-2 border-brand-light;
+  }
+
+  .about__partners-header {
+    @apply text-center mb-12;
+  }
+
+  .about__partners-title {
+    @apply font-sans text-2xl md:text-3xl font-bold text-brand-teal uppercase;
+  }
+
+    .about__partners-grid {
+    @apply flex gap-8 overflow-x-auto pb-4;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; 
+    -ms-overflow-style: none; 
+  }
+
+  /* Скрыть скроллбар */
+  .about__partners-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .about__partner {
+    @apply flex-shrink-0 flex items-center justify-center;
+    scroll-snap-align: center;
+    width: 200px;
+    height: 100px;
+  }
+
+  .about__partner-img {
+    @apply w-auto h-auto max-w-full;
+    max-height: 70px;
+    filter: grayscale(1) brightness(0.7);
+    opacity: 0.6;
+    transition: filter 0.3s ease, opacity 0.3s ease, transform 0.3s ease;
+  }
+
+  .about__partner:hover .about__partner-img {
+    filter: grayscale(0) brightness(1);
+    opacity: 1;
+    transform: scale(1.05);
+  }
+
+
+  @media (max-width: 1024px) {
+    .about__split {
+      @apply grid-cols-1 gap-12;
+    }
+
+    .about__header {
+      @apply mb-16;
+    }
+
+    .about__title {
+      @apply text-3xl sm:text-4xl;
+    }
+
+    .about__subtitle {
+      @apply text-lg;
+    }
+
+    .about__path-title {
+      @apply text-2xl mb-10;
+    }
+
+    .about__step-num {
+      @apply text-3xl;
+      min-width: 50px;
+    }
+
+    .about__step-title {
+      @apply text-xl;
+    }
+
+    .about__step-desc {
+      @apply text-base;
+    }
+
+    .about__stat-num {
+      @apply text-5xl;
+    }
+
+    .about__admission-title {
+      @apply text-2xl;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .about {
+      @apply py-16;
+    }
+
+    .about__header {
+      @apply mb-12;
+    }
+
+    .about__title {
+      @apply text-2xl;
+    }
+
+    .about__subtitle {
+      @apply text-base;
+    }
+
+    .about__stats {
+      @apply grid-cols-1 gap-6;
+    }
+
+    .about__stat-num {
+      @apply text-4xl;
+    }
+
+    .about__stat-label {
+      @apply text-sm;
+    }
+
+    .about__admission {
+      @apply pt-6;
+    }
+
+    .about__admission-title {
+      @apply text-xl;
+    }
+
+    .about__admission-desc {
+      @apply text-base;
+    }
+
+    .about__admission-btn {
+      @apply px-6 py-3 text-sm;
+    }
+
+     .about__partners-grid {
+      @apply gap-6;
+    }
+
+    .about__partner {
+      width: 160px;
+      height: 80px;
+    }
+
+    .about__partner-img {
+      max-height: 55px;
+    }
+  }
 }
