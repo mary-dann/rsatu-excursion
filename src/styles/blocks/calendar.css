@@ -56,24 +56,21 @@
 
 
   .calendar-card__date-inline {
-  @apply font-bold;
-  font-size: 32px;
-  color: var(--cat-color);
-}
+    @apply font-bold;
+    font-size: 32px;
+    color: var(--cat-color);
+  }
 
-.calendar-card__month-inline {
-  @apply font-normal;
-  font-size: 12px;
-  color: var(--color-brand-dark);
-}
+  .calendar-card__month-inline {
+    @apply font-normal;
+    font-size: 12px;
+    color: var(--color-brand-dark);
+  }
   /* Контент карточки */
   .calendar-card__content {
     @apply p-6 flex flex-col flex-1;
   }
 
-  .calendar-card__tag {
-    @apply font-sans text-[10px] uppercase tracking-widest text-brand-blue font-bold mb-3;
-  }
 
   .calendar-card__title {
     @apply font-sans text-xl font-bold text-brand-dark mb-3 leading-snug;
@@ -95,6 +92,7 @@
     @apply text-brand-light;
   }
 
+  /*обрезать текст до 3 строк*/
   .calendar-card__desc {
     @apply font-sans text-sm text-gray-600 leading-relaxed mb-6 flex-1;
     display: -webkit-box;
@@ -103,22 +101,16 @@
     overflow: hidden;
   }
 
-  /* Подвал карточки */
   .calendar-card__footer {
-    @apply flex items-center justify-between gap-4 pt-4 border-t border-brand-light/30;
-  }
-
-  .calendar-card__status--few {
-    @apply text-brand-red;
-  }
-
-  .calendar-card__status--ok {
-    @apply text-brand-teal;
+    @apply flex items-center justify-between gap-4 pt-4;
   }
 
   .calendar-card__btn {
-    @apply font-sans text-xs font-bold uppercase tracking-wider 
-           text-brand-dark hover:text-brand-blue 
-           no-underline transition-colors duration-200;
+    @apply inline-flex items-center justify-center
+          font-sans text-xs font-bold uppercase tracking-wider
+          px-5 py-2 rounded-lg
+          bg-brand-light text-white
+          hover:text-brand-blue
+          no-underline transition-colors duration-200;
   }
 }

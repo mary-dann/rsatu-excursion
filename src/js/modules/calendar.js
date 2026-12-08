@@ -11,7 +11,6 @@ export const initInteractiveCalendar = () => {
       time: '10:00',
       location: 'Главный корпус',
       desc: 'описание',
-      statusClass: 'calendar-card__status--few'
     },
     {
       date: '2026-12-05',
@@ -21,7 +20,6 @@ export const initInteractiveCalendar = () => {
       time: '14:00',
       location: 'Лаборатория «Образ»',
       desc: 'описание',
-      statusClass: 'calendar-card__status--ok'
     },
     {
       date: '2026-12-12',
@@ -31,7 +29,6 @@ export const initInteractiveCalendar = () => {
       time: '11:00',
       location: 'Актовый зал',
       desc: 'описание',
-      statusClass: 'calendar-card__status--ok'
     },
     {
       date: '2026-12-24',
@@ -41,7 +38,6 @@ export const initInteractiveCalendar = () => {
       time: '10:00',
       location: 'Лаборатория «Дронлаб»',
       desc: 'описание',
-      statusClass: 'calendar-card__status--ok'
     },
     {
       date: '2026-12-28',
@@ -50,8 +46,7 @@ export const initInteractiveCalendar = () => {
       title: 'Презентация образовательных программ',
       time: '15:00',
       location: 'Актовый зал',
-      desc: 'Вописание',
-      statusClass: 'calendar-card__status--ok'
+      desc: 'описание',
     }
   ];
 
