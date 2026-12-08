@@ -13,11 +13,11 @@
   }
 
   .filmstrip__label {
-    @apply font-mono text-xs uppercase tracking-[0.2em] text-brand-teal mb-2;
+    @apply font-sans text-xs uppercase tracking-[0.2em] text-brand-teal mb-2;
   }
 
   .filmstrip__title {
-    @apply font-mono font-bold text-2xl sm:text-3xl md:text-4xl text-white mb-2;
+    @apply font-sans font-bold text-2xl sm:text-3xl md:text-4xl text-white mb-2;
   }
 
   .filmstrip__controls { 
@@ -79,7 +79,7 @@
   }
 
   .filmstrip__more-icon {
-    @apply font-mono text-4xl font-bold text-brand-light transition-all duration-300;
+    @apply font-sans text-4xl font-bold text-brand-light transition-all duration-300;
   }
 
   .filmstrip__more-text {

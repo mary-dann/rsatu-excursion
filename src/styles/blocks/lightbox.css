@@ -44,11 +44,11 @@
   }
 
   .lightbox__caption {
-    @apply font-mono text-sm text-white/80 mt-4 text-center;
+    @apply font-sans text-sm text-white/80 mt-4 text-center;
   }
 
   .lightbox__counter {
-    @apply font-mono text-xs text-white/50 mt-2;
+    @apply font-sans text-xs text-white/50 mt-2;
   }
 
   @keyframes lightboxFadeIn {

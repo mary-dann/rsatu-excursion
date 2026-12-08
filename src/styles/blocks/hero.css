@@ -22,7 +22,7 @@
   }
 
   .hero__title {
-    @apply font-mono font-bold text-5xl sm:text-6xl md:text-7xl lg:text-8xl 
+    @apply font-sans font-bold text-5xl sm:text-6xl md:text-7xl lg:text-8xl 
            text-white leading-[0.95] mb-8;
   }
 
@@ -33,7 +33,7 @@
 
   .hero__cta {
     @apply inline-flex items-center gap-2 px-8 py-4 
-           bg-sky text-white font-mono font-bold sm:text-lg 
+           bg-sky text-white font-sans font-bold sm:text-lg 
            rounded-lg no-underline whitespace-nowrap
            shadow-lg hover:bg-white hover:shadow-xl hover:scale-105 hover:text-sky
            active:scale-100

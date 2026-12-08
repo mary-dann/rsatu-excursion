@@ -9,7 +9,7 @@
 
   /* Заголовки колонок */
   .footer__title {
-    @apply mb-4 text-base font-mono font-bold uppercase tracking-wider text-brand-light;
+    @apply mb-4 text-base font-sans font-bold uppercase tracking-wider text-brand-light;
   }
 
   /* Текст и ссылки */

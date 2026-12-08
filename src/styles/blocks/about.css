@@ -16,7 +16,7 @@
   }
 
   .about__title {
-    @apply font-mono font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl 
+    @apply font-sans font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl 
            text-brand-dark leading-[1.05];
   }
 
@@ -32,20 +32,4 @@
     @apply font-sans text-lg md:text-xl text-gray-700 leading-relaxed;
   }
 
-  /* Статистика */
-  .about__stats {
-    @apply grid grid-cols-3 gap-4 md:gap-8 mt-12 pt-8 border-t border-brand-light;
-  }
-
-  .about__stat {
-    @apply flex flex-col gap-2;
-  }
-
-  .about__stat-number {
-    @apply font-mono font-bold text-3xl md:text-4xl text-brand-dark;
-  }
-
-  .about__stat-label {
-    @apply font-sans text-sm text-gray-600;
-  }
 }

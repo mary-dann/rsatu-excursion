@@ -57,16 +57,16 @@
     }
 
   .header__nav-title {
-      @apply m-0 font-mono text-sm uppercase tracking-[0.25em] text-brand-teal md:mt-0 mt-8;
+      @apply m-0 font-sans text-sm uppercase tracking-[0.25em] text-brand-teal md:mt-0 mt-8;
   }  
 
   .header__nav-text {
-    @apply m-0 font-mono text-sm sm:text-base md:text-2xl leading-relaxed text-white uppercase;
+    @apply m-0 font-sans text-sm sm:text-base md:text-2xl leading-relaxed text-white uppercase;
   }
 
   .header__nav-categories {
     @apply block w-full text-left
-           font-mono text-xl md:text-5xl font-bold text-brand-light/60 uppercase
+           font-sans text-xl md:text-5xl font-bold text-brand-light/60 uppercase
            bg-transparent 
            cursor-pointer py-2 px-3 no-underline
            transition-all duration-200 ease-in-out
@@ -110,7 +110,7 @@
   /* CTA-кнопки */
   .header__cta {
     @apply mt-2 inline-flex items-center justify-center rounded-lg bg-brand-red px-6 py-4
-           font-mono text-base font-bold text-white no-underline
+           font-sans text-base font-bold text-white no-underline
            shadow-lg transition-all duration-200
            hover:bg-white hover:text-brand-red
            focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-red;

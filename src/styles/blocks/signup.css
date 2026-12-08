@@ -13,11 +13,11 @@
   }
 
   .signup__label {
-    @apply font-mono text-xs uppercase tracking-[0.2em] text-brand-teal mb-3;
+    @apply font-sans text-xs uppercase tracking-[0.2em] text-brand-teal mb-3;
   }
 
   .signup__title {
-    @apply font-mono font-bold text-3xl sm:text-4xl md:text-5xl text-brand-dark mb-4 leading-tight;
+    @apply font-sans font-bold text-3xl sm:text-4xl md:text-5xl text-brand-dark mb-4 leading-tight;
   }
 
   .signup__subtitle {
@@ -92,7 +92,7 @@
 
   .signup__btn {
     @apply relative px-8 py-3 bg-brand-teal text-white 
-           font-mono text-sm font-bold uppercase tracking-wider
+           font-sans text-sm font-bold uppercase tracking-wider
            rounded-lg border-2 border-brand-teal
            hover:bg-transparent hover:text-brand-teal
            focus:outline-none focus:ring-2 focus:ring-brand-teal/50
