@@ -11,9 +11,9 @@ export const initLightbox = () => {
   const nextBtn = lightbox.querySelector('#lightboxNext');
 
   // Собираем все фото из плёнки кроме карточки "+"
-  const frames = Array.from(
-    document.querySelectorAll('.filmstrip__frame:not(.filmstrip__frame--more)')
-  );
+ const frames = Array.from(
+  document.querySelectorAll('.filmstrip__frame')
+);
 
   if (frames.length === 0) return;
 
@@ -37,7 +37,7 @@ export const initLightbox = () => {
 
     lightboxImg.src = photo.src;
     lightboxImg.alt = photo.alt;
-    lightboxCaption.textContent = photo.caption;
+    //lightboxCaption.textContent = photo.caption; 
     lightboxCounter.textContent = `${currentIndex + 1} из ${photos.length}`;
 
     // Перезапускаем анимацию появления

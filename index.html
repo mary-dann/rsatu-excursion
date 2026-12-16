@@ -186,8 +186,8 @@
       <div class="about__container">
         
         <div class="about__header">
-          <h2 class="about__title">От экскурсии - к профессии</h2>
-          <p class="about__subtitle">
+          <h2 class="about__title reveal reveal--up">От экскурсии - к профессии</h2>
+          <p class="about__subtitle reveal reveal--up">
             Экскурсия - это погружение в профессию.<br>Вы поработаете с оборудованием 
             в лабораториях ПИШ, пообщаетесь со студентами ...
           </p>
@@ -196,11 +196,11 @@
         <div class="about__split">
         
           <div class="about__path">
-            <h3 class="about__path-title">Подзаголовок</h3>
+            <h3 class="about__path-title reveal reveal--up">Подзаголовок</h3>
             
             <div class="about__steps">
               
-              <div class="about__step">
+              <div class="about__step reveal reveal--up">
                 <span class="about__step-num">01</span>
                 <div class="about__step-content">
                   <h4 class="about__step-title">Побывай</h4>
@@ -210,7 +210,7 @@
                 </div>
               </div>
 
-              <div class="about__step">
+              <div class="about__step reveal reveal--up">
                 <span class="about__step-num">02</span>
                 <div class="about__step-content">
                   <h4 class="about__step-title">Попробуй</h4>
@@ -220,7 +220,7 @@
                 </div>
               </div>
 
-              <div class="about__step">
+              <div class="about__step reveal reveal--up">
                 <span class="about__step-num">03</span>
                 <div class="about__step-content">
                   <h4 class="about__step-title">Поступи</h4>
@@ -233,7 +233,7 @@
 
             </div>
 
-            <a href="#calendar" class="about__path-cta">
+            <a href="#calendar" class="about__path-cta reveal reveal--up">
               Смотреть расписание экскурсий
               <span class="about__path-arrow">→</span>
             </a>
@@ -242,37 +242,42 @@
           <div class="about__right">
             
             <div class="about__stats">
-              
-              <div class="about__stat">
-                <span class="about__stat-num">7</span>
+                           
+              <div class="about__stat reveal reveal--up">
+                <span class="about__stat-number" data-count="7">0</span>
+                <br>
                 <span class="about__stat-label">лабораторий ПИШ</span>
               </div>
 
-              <div class="about__stat">
-                <span class="about__stat-num">40+</span>
+              <div class="about__stat reveal reveal--up">
+                <span class="about__stat-number" data-count="40" data-suffix="+">0</span>
+                <br>
                 <span class="about__stat-label">индустриальных партнёров</span>
               </div>
 
-              <div class="about__stat">
-                <span class="about__stat-num">95%</span>
-                <span class="about__stat-label">выпускников трудоустраиваются</span>
+              <div class="about__stat reveal reveal--up">
+                <div class="about__stat-number" data-count="3000" data-suffix="+">0</div>
+                <br>
+                <div class="about__stat-label">Студентов</div>
               </div>
 
-              <div class="about__stat">
-                <span class="about__stat-num">2027</span>
-                <span class="about__stat-label">новый кампус «Меркурий»</span>
+              <div class="about__stat reveal reveal--up">
+                <span class="about__stat-number" data-count="95" data-suffix="%">0</span>
+                <br>
+                <span class="about__stat-label">выпускников трудоустраиваются</span>
               </div>
+              
             </div>
 
             <div class="about__admission">
-              <h4 class="about__admission-title">Готов поступить?</h4>
-              <p class="about__admission-desc">
+              <h4 class="about__admission-title reveal reveal--up">Готов поступить?</h4>
+              <p class="about__admission-desc reveal reveal--up">
                 Узнай о программах, бюджете, общежитии и стипендиях. 
                 Приёмная комиссия ответит на все вопросы.
               </p>
               <a href="https://www.rsatu.ru/applicants/the_admissions_committee/" 
                 target="_blank" rel="noopener noreferrer" 
-                class="about__admission-btn">
+                class="about__admission-btn reveal reveal--up">
                 Приёмная комиссия
                 <span class="about__admission-arrow">→</span>
               </a>
@@ -291,9 +296,9 @@
       <div class="labs__container">
         
         <div class="labs__header">
-          <h2 class="labs__title reveal reveal--left">Дуальные лаборатории</h2>
-          <h2 class="labs__title reveal reveal--left">передовой инженерной школы</h2>
-          <p class="labs__subtitle reveal reveal--left">
+          <h2 class="labs__title reveal reveal--up">Дуальные лаборатории</h2>
+          <h2 class="labs__title reveal reveal--up">передовой инженерной школы</h2>
+          <p class="labs__subtitle reveal reveal--up">
             Современные пространства, где теория встречается с практикой
           </p>
         </div>
@@ -479,93 +484,111 @@
         <div class="calendar__container">
           
           <div class="calendar__header">
-            <h2 class="calendar__title">Календарь мероприятий</h2>
-            <p class="calendar__subtitle">
+            <h2 class="calendar__title reveal reveal--up">Календарь мероприятий</h2>
+            <p class="calendar__subtitle reveal reveal--up">
               Выберите удобное мероприятие и запишитесь на экскурсию
             </p>
           </div>
 
           <!-- Сетка карточек мероприятий (заполняется из JS) -->
-          <div class="calendar__grid" id="calendarGrid">
+          <div class="calendar__grid reveal" id="calendarGrid">
 
           </div>
 
         </div>
       </section>
 
-    <!-- фото с мероприятий -->
-    <section class="filmstrip" id="gallery" aria-label="Фото с прошлых экскурсий">
-      <div class="filmstrip__header">
-        <div class="filmstrip__container reveal reveal--left">
-          <h2 class="filmstrip__title">Как проходят экскурсии</h2>
+      <!-- фото с мероприятий -->
+      <section class="filmstrip" id="gallery" aria-label="Фото с прошлых экскурсий">
+        <div class="filmstrip__header">
+          <div class="filmstrip__container reveal reveal--up">
+            <h2 class="filmstrip__title">Как проходят экскурсии</h2>
+          </div>
         </div>
-        
-        <div class="filmstrip__controls">
-          <button class="filmstrip__btn filmstrip__btn--prev" id="filmPrev" type="button" aria-label="Предыдущее фото">
-            <span class="filmstrip__btn-icon" aria-hidden="true">←</span>
-          </button>
-          <button class="filmstrip__btn filmstrip__btn--next" id="filmNext" type="button" aria-label="Следующее фото">
-            <span class="filmstrip__btn-icon" aria-hidden="true">→</span>
-          </button>
-        </div>
-      </div>
 
-      <div class="filmstrip__track" id="filmTrack">
+        <!-- Обёртка для позиционирования кнопок -->
+        <div class="filmstrip__track-wrapper reveal reveal--up">
           
-        <article class="filmstrip__frame">
-          <img src="/src/images/photos/open-day-1.jpg" alt="фото 1" class="filmstrip__img" loading="lazy">
-        </article>
-        
-        <article class="filmstrip__frame">
-          <img src="/src/images/photos/open-day-7.jpg" alt="фото 7" class="filmstrip__img" loading="lazy">
-        </article>
-        
-        <article class="filmstrip__frame">
-          <img src="/src/images/photos/open-day-9.jpg" alt="фото 9" class="filmstrip__img" loading="lazy">
-        </article>
+          <!-- Кнопка назад -->
+          <button class="filmstrip__btn filmstrip__btn--prev" id="filmPrev" type="button" aria-label="Предыдущее фото">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
 
-        <article class="filmstrip__frame ">
-          <img src="/src/images/photos/open-day-8.jpg" alt="фото 8" class="filmstrip__img" loading="lazy">
-        </article>
+          <!-- Трек с фото -->
+          <div class="filmstrip__track" id="filmTrack">
+            
+            <article class="filmstrip__frame">
+              <img src="/src/images/photos/open-day-1.jpg" alt="фото 1" class="filmstrip__img" loading="lazy">
+            </article>
+            
+            <article class="filmstrip__frame">
+              <img src="/src/images/photos/open-day-7.jpg" alt="фото 7" class="filmstrip__img" loading="lazy">
+            </article>
+            
+            <article class="filmstrip__frame">
+              <img src="/src/images/photos/open-day-9.jpg" alt="фото 9" class="filmstrip__img" loading="lazy">
+            </article>
 
-        <article class="filmstrip__frame">
-          <img src="/src/images/photos/open-day-3.jpg" alt="фото 3" class="filmstrip__img" loading="lazy">
-        </article>
+            <article class="filmstrip__frame">
+              <img src="/src/images/photos/open-day-8.jpg" alt="фото 8" class="filmstrip__img" loading="lazy">
+            </article>
 
-        <article class="filmstrip__frame">
-          <img src="/src/images/photos/open-day-4.jpg" alt="фото 4" class="filmstrip__img" loading="lazy">
-        </article>
+            <article class="filmstrip__frame">
+              <img src="/src/images/photos/open-day-3.jpg" alt="фото 3" class="filmstrip__img" loading="lazy">
+            </article>
 
-        <article class="filmstrip__frame">
-          <img src="/src/images/photos/open-day-5.jpg" alt="фото 5" class="filmstrip__img" loading="lazy">
-        </article>
+            <article class="filmstrip__frame">
+              <img src="/src/images/photos/open-day-4.jpg" alt="фото 4" class="filmstrip__img" loading="lazy">
+            </article>
 
-        <article class="filmstrip__frame">
-          <img src="/src/images/photos/open-day-10.jpg" alt="фото 10" class="filmstrip__img" loading="lazy">
-        </article>
+            <article class="filmstrip__frame">
+              <img src="/src/images/photos/open-day-5.jpg" alt="фото 5" class="filmstrip__img" loading="lazy">
+            </article>
 
-        <article class="filmstrip__frame">
-          <img src="/src/images/photos/open-day-11.jpg" alt="фото 11" class="filmstrip__img" loading="lazy">
-        </article>
-                
-        <!-- ссылка на альбом -->
-        <div class="filmstrip__frame filmstrip__frame--more">
-          <a href="https://vk.ru/album-38910517_309429966" class="filmstrip__more-link">
-            <span class="filmstrip__more-icon" aria-hidden="true">+</span>
-            <span class="filmstrip__more-text">Смотреть весь<br>фотоальбом</span>
-          </a>
-        </div>        
+            <article class="filmstrip__frame">
+              <img src="/src/images/photos/open-day-10.jpg" alt="фото 10" class="filmstrip__img" loading="lazy">
+            </article>
 
-      </div>
-    </section>
+            <article class="filmstrip__frame">
+              <img src="/src/images/photos/open-day-11.jpg" alt="фото 11" class="filmstrip__img" loading="lazy">
+            </article>
+                  
+            <!-- ссылка на альбом -->
+            <a href="https://vk.ru/album-38910517_309429966" target="_blank" rel="noopener noreferrer" class="filmstrip__more-btn-inline">
+              Весь альбом
+              <span class="filmstrip__more-arrow">→</span>
+            </a>
+
+          </div>
+
+          <!-- Кнопка вперёд -->
+          <button class="filmstrip__btn filmstrip__btn--next" id="filmNext" type="button" aria-label="Следующее фото">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+
+        </div>
+      </section>
 
       <div class="partners">
         <div class="partners-container">
-          <div class="partners-header">
+          <div class="partners-header reveal reveal--up">
             <h3 class="partners-title">Индустриальные партнёры</h3>
+            
           </div>
 
-          <div class="partners-grid">
+          <div class="partners__carousel reveal reveal--up">
+  
+            <button class="partners__btn partners__btn--prev" aria-label="Назад">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+          
+          <div class="partners__grid" id="partnersCarousel">
             
             <div class="partner">
               <img src="/src/images/partners/odk-saturn.svg" alt="ОДК-Сатурн" class="partner-img">
@@ -612,159 +635,17 @@
             </div>
           </div>
            
+          <button class="partners__btn partners__btn--next" aria-label="Вперёд">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+
+        </div>
+
         </div>
       </div>
     
-    <!--
-    <section class="signup" id="signup" aria-label="Запись на экскурсию">
-      <div class="signup__container">
-        
-        <div class="signup__header">
-          <h2 class="signup__title">Запишитесь на экскурсию</h2>
-          <p class="signup__subtitle">
-            Оставьте заявку, и мы свяжемся с вами для подтверждения даты и времени. 
-            Группы небольшие, поэтому места ограничены.
-          </p>
-        </div>
-
-        <form class="signup__form" id="signupForm" novalidate>
-          
-          <div class="signup__row">
-            <div class="signup__field">
-              <label for="name" class="signup__label-field">
-                Имя <span class="signup__required">*</span>
-              </label>
-              <input 
-                type="text" 
-                id="name" 
-                name="name" 
-                class="signup__input" 
-                placeholder="Имя Фамилия"
-                maxlength="50"
-                required
-              >
-              <span class="signup__error" data-error="name">
-                От 2 до 50 символов, только буквы, пробел и дефис
-              </span>
-            </div>
-
-            <div class="signup__field">
-              <label for="phone" class="signup__label-field">
-                Телефон <span class="signup__required">*</span>
-              </label>
-              <input 
-                type="tel" 
-                id="phone" 
-                name="phone" 
-                class="signup__input" 
-                placeholder="+7 (___) ___-__-__"
-                required
-              >
-              <span class="signup__error" data-error="phone">
-                Введите номер полностью в формате +7 (___) ___-__-__
-              </span>
-            </div>
-          </div>
-
-          <div class="signup__row">
-            <div class="signup__field">
-              <label for="email" class="signup__label-field">E-mail</label>
-              <input 
-                type="email" 
-                id="email" 
-                name="email" 
-                class="signup__input" 
-                placeholder="example@mail.ru"
-              >
-              <span class="signup__error" data-error="email">
-                Введите корректный email
-              </span>
-            </div>
-
-            <div class="signup__field">
-              <label for="role" class="signup__label-field">
-                Кто вы <span class="signup__required">*</span>
-              </label>
-              <select id="role" name="role" class="signup__input" required>
-                <option value="">Выберите вариант</option>
-                <option value="applicant">Абитуриент</option>
-                <option value="parent">Родитель</option>
-                <option value="teacher">Педагог</option>
-                <option value="other">Другое</option>
-              </select>
-              <span class="signup__error" data-error="role">
-                Выберите, кто вы
-              </span>
-            </div>
-          </div>
-
-          <div class="signup__field signup__field--full">
-            <label for="program" class="signup__label-field">
-              Какая образовательная программа интересует
-            </label>
-            <select id="program" name="program" class="signup__input">
-              <option value="">Не выбрано</option>
-              <option value="1">Авиационные и ракетные двигатели</option>
-              <option value="2">Информатика, программирование и искусственный интеллект</option>
-              <option value="3">Радиотехника и беспилотные системы</option>
-              <option value="4">Инновационное машиностроение</option>
-              <option value="5">Передовые и производственные технологии и промышленная автоматизация</option>
-              <option value="6">Инженерная физика, компьютерное моделирование и цифровые двойники</option>
-              <option value="7">Теплоэнергетика и  электроэнергетика</option>
-              <option value="8">Новые материалы и аддитивные технологии</option>
-              <option value="9">Управление качеством</option>
-              <option value="10">Экономика и менеджмент</option>
-              <option value="11">Развитие городских сервисов и управление проектами</option>
-              <option value="12">Педагогическое образование физико-математического профиля</option>
-            </select>
-          </div>
-
-          <div class="signup__field signup__field--full">
-            <label for="message" class="signup__label-field">
-              Сообщение
-            </label>
-            <textarea 
-              id="message" 
-              name="message" 
-              class="signup__input signup__textarea" 
-              placeholder="Количество человек, особые пожелания, вопросы..."
-              rows="4"
-              maxlength="500"
-            ></textarea>
-            <span class="signup__error" data-error="message">
-              Сообщение не должно превышать 500 символов
-            </span>
-          </div>
-
-          <div class="signup__actions">
-            <label class="signup__checkbox">
-              <input type="checkbox" id="agree" name="agree" required>
-              <span class="signup__checkbox-text">
-                Я согласен на обработку персональных данных <span class="signup__required">*</span>
-              </span>
-            </label>
-            <span class="signup__error signup__error--inline" data-error="agree">
-              Необходимо согласие
-            </span>
-
-            <button type="submit" class="signup__btn">
-              <span class="signup__btn-text">Отправить заявку</span>
-              <span class="signup__btn-loading" style="display: none;">Отправка...</span>
-            </button>
-          </div>
-
-          <div class="signup__success" style="display: none;">
-            <span class="signup__success-icon">✓</span>
-            <p class="signup__success-text">
-              Заявка отправлена! Мы свяжемся с вами в течение рабочего дня.
-            </p>
-          </div>
-
-        </form>
-      </div>
-    </section>
-  -->
-
   </main>
 
   

@@ -9,6 +9,8 @@ import { initLightbox } from './modules/lightbox.js';
 import { initFaqAccordion } from './modules/faq.js';
 import { initRevealAnimations } from './modules/reveal.js';
 import { initLabCardFlip } from './modules/labs.js';
+import { initPartnersCarousel } from './modules/partners.js';
+import { initAboutAnimations } from './modules/about.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   const burger = document.getElementById('burger');
@@ -248,9 +250,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  
   initLightbox();   
   initFaqAccordion();
   initRevealAnimations(); 
   initInteractiveCalendar();
   initLabCardFlip();
+  initPartnersCarousel();
+  initAboutAnimations();
 });
