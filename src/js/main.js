@@ -8,6 +8,7 @@ import { initInteractiveCalendar } from './modules/calendar.js';
 import { initLightbox } from './modules/lightbox.js';
 import { initFaqAccordion } from './modules/faq.js';
 import { initRevealAnimations } from './modules/reveal.js';
+import { initLabCardFlip } from './modules/labs.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   const burger = document.getElementById('burger');
@@ -251,4 +252,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initFaqAccordion();
   initRevealAnimations(); 
   initInteractiveCalendar();
+  initLabCardFlip();
 });

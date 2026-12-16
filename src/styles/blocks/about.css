@@ -102,7 +102,6 @@
            no-underline transition-all duration-200;
   }
  
-
   .about__admission-arrow {
     @apply transition-transform duration-200;
   }
@@ -110,53 +109,6 @@
   .about__admission-btn:hover .about__admission-arrow {
     @apply translate-x-2;
   }
-
-  .about__partners {
-    @apply mt-20 pt-16 border-t-2 border-brand-light;
-  }
-
-  .about__partners-header {
-    @apply text-center mb-12;
-  }
-
-  .about__partners-title {
-    @apply font-sans text-2xl md:text-3xl font-bold text-brand-teal uppercase;
-  }
-
-    .about__partners-grid {
-    @apply flex gap-8 overflow-x-auto pb-4;
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none; 
-    -ms-overflow-style: none; 
-  }
-
-  /* Скрыть скроллбар */
-  .about__partners-grid::-webkit-scrollbar {
-    display: none;
-  }
-
-  .about__partner {
-    @apply flex-shrink-0 flex items-center justify-center;
-    scroll-snap-align: center;
-    width: 200px;
-    height: 100px;
-  }
-
-  .about__partner-img {
-    @apply w-auto h-auto max-w-full;
-    max-height: 70px;
-    filter: grayscale(1) brightness(0.7);
-    opacity: 0.6;
-    transition: filter 0.3s ease, opacity 0.3s ease, transform 0.3s ease;
-  }
-
-  .about__partner:hover .about__partner-img {
-    filter: grayscale(0) brightness(1);
-    opacity: 1;
-    transform: scale(1.05);
-  }
-
 
   @media (max-width: 1024px) {
     .about__split {
@@ -245,18 +197,6 @@
     .about__admission-btn {
       @apply px-6 py-3 text-sm;
     }
-
-     .about__partners-grid {
-      @apply gap-6;
-    }
-
-    .about__partner {
-      width: 160px;
-      height: 80px;
-    }
-
-    .about__partner-img {
-      max-height: 55px;
-    }
+    
   }
 }

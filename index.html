@@ -83,16 +83,6 @@
             </ul>
           </div>
 
-
-            <li class="header__menu-item">
-                <a href="/rsatu-excursion/calendar.html" class="header__menu-link">Календарь мероприятий</a>
-              </li>
-              <!-- 
-              <li class="header__menu-item">
-                <a href="#contacts" class="header__menu-link">Контакты</a>
-              </li> -->
-
-
           <!-- Курсы -->
           <div class="header__category-content" id="category-courses">
             <h3 class="header__nav-title">Курсы для школьников</h3>
@@ -292,65 +282,11 @@
 
         </div>
 
-        <!-- партнеры -->
-
-        <div class="about__partners">
-          <div class="about__partners-header">
-            <h3 class="about__partners-title">Индустриальные партнёры</h3>
-          </div>
-
-          <div class="about__partners-grid">
-            
-            <div class="about__partner">
-              <img src="/src/images/partners/odk-saturn.svg" alt="ОДК-Сатурн" class="about__partner-img">
-            </div>
-
-            <div class="about__partner">
-              <img src="/src/images/partners/odk.svg" alt="ОДК" class="about__partner-img">
-            </div>
-
-            <div class="about__partner">
-              <img src="/src/images/partners/rzp.svg" alt="Рыбинский завод приборостроения" class="about__partner-img">
-            </div>
-
-            <div class="about__partner">
-              <img src="/src/images/partners/npc-bas-yao.svg" alt="НПЦ БАС ЯО" class="about__partner-img">
-            </div>
-
-            <div class="about__partner">
-              <img src="/src/images/partners/npo-krista.svg" alt="НПО Криста" class="about__partner-img">
-            </div>
-
-            <div class="about__partner">
-              <img src="/src/images/partners/pish-horizontal.svg" alt="" class="about__partner-img">
-            </div>
-
-            <div class="about__partner">
-              <img src="/src/images/partners/rostec.svg" alt="" class="about__partner-img">
-            </div>
-
-            <div class="about__partner">
-              <img src="/src/images/partners/russkaya-mekhanika.svg" alt="" class="about__partner-img">
-            </div>
-
-            <div class="about__partner">
-              <img src="/src/images/partners/sberenergo-development-raster.png" alt="" class="about__partner-img">
-            </div>
-
-            <div class="about__partner">
-              <img src="/src/images/partners/sber.svg" alt="" class="about__partner-img">
-            </div>
-
-            <div class="about__partner">
-              <img src="/src/images/partners/vtb.svg" alt="" class="about__partner-img">
-            </div>
-          </div>
-           
-        </div>
 
       </div>
     </section>
 
+    <!-- Лаборатории -->
     <section class="labs" id="labs" aria-label="Лаборатории университета">
       <div class="labs__container">
         
@@ -363,83 +299,176 @@
         </div>
 
         <div class="labs__mosaic">
-          
+  
           <!-- Образ (2×2) -->
-          <a href="https://www.rsatu.ru/pish/obraz/" target="_blank" rel="noopener noreferrer" class="lab-card lab-card--large reveal">
-            <div class="lab-card__image">
-              <img src="/src/images/photos/obraz.jpg" alt="Образ">
+          <div class="lab-card lab-card--large reveal" data-flip>
+            <div class="lab-card__inner">
+              <div class="lab-card__front">
+                <div class="lab-card__image">
+                  <img src="/src/images/photos/obraz.jpg" alt="Образ">
+                </div>
+                <div class="lab-card__overlay">
+                  <h3 class="lab-card__title">Образ</h3>
+                  <!-- <p class="lab-card__desc">Компьютерное моделирование и промышленный</p> -->
+                </div>
+              </div>
+              <div class="lab-card__back">
+                <h3 class="lab-card__back-title">Образ</h3>
+                <p class="lab-card__back-desc">
+                  Лаборатория компьютерного моделирования и промышленного дизайна. 
+                </p>
+                <a href="https://www.rsatu.ru/pish/obraz/" target="_blank" rel="noopener noreferrer" class="lab-card__back-btn">
+                  Подробнее →
+                </a>
+              </div>
             </div>
-            <div class="lab-card__overlay">
-              <h3 class="lab-card__title">Образ</h3>
-              <p class="lab-card__desc">Компьютерное моделирование и промышленный дизайн</p>
-            </div>
-          </a>
+          </div>
 
           <!-- Импульс (1×1) -->
-          <a href="https://www.rsatu.ru/pish/impuls/" target="_blank" rel="noopener noreferrer" class="lab-card reveal">
-            <div class="lab-card__image">
-              <img src="/src/images/photos/impuls.jpg" alt="Импульс">
+          <div class="lab-card reveal" data-flip>
+            <div class="lab-card__inner">
+              <div class="lab-card__front">
+                <div class="lab-card__image">
+                  <img src="/src/images/photos/impuls.jpg" alt="Импульс">
+                </div>
+                <div class="lab-card__overlay">
+                  <h3 class="lab-card__title">Импульс</h3>
+                  <!-- <p class="lab-card__desc">Физическое моделирование газотурбинных двигателей</p> -->
+                </div>
+              </div>
+              <div class="lab-card__back">
+                <h3 class="lab-card__back-title">Импульс</h3>
+                <p class="lab-card__back-desc">
+                  Лаборатория физического моделирования газотурбинных двигателей.
+                </p>
+                <a href="https://www.rsatu.ru/pish/impuls/" target="_blank" rel="noopener noreferrer" class="lab-card__back-btn">
+                  Подробнее →
+                </a>
+              </div>
             </div>
-            <div class="lab-card__overlay">
-              <h3 class="lab-card__title">Импульс</h3>
-              <p class="lab-card__desc">Физическое моделирование газотурбинных двигателей</p>
-            </div>
-          </a>
+          </div>
 
           <!-- Дендрит (1×2) -->
-          <a href="https://www.rsatu.ru/pish/dendrit/" target="_blank" rel="noopener noreferrer" class="lab-card lab-card--tall reveal">
-            <div class="lab-card__image">
-              <img src="/src/images/photos/dendrit.jpg" alt="Дендрит">
+          <div class="lab-card lab-card--tall reveal" data-flip>
+            <div class="lab-card__inner">
+              <div class="lab-card__front">
+                <div class="lab-card__image">
+                  <img src="/src/images/photos/dendrit.jpg" alt="Дендрит">
+                </div>
+                <div class="lab-card__overlay">
+                  <h3 class="lab-card__title">Дендрит</h3>
+                  <!-- <p class="lab-card__desc">Перспективные материалы и технологии</p> -->
+                </div>
+              </div>
+              <div class="lab-card__back">
+                <h3 class="lab-card__back-title">Дендрит</h3>
+                <p class="lab-card__back-desc">
+                  Лаборатория перспективных материалов и аддитивных технологий.
+                </p>
+                <a href="https://www.rsatu.ru/pish/dendrit/" target="_blank" rel="noopener noreferrer" class="lab-card__back-btn">
+                  Подробнее →
+                </a>
+              </div>
             </div>
-            <div class="lab-card__overlay">
-              <h3 class="lab-card__title">Дендрит</h3>
-              <p class="lab-card__desc">Перспективные материалы и технологии</p>
-            </div>
-          </a>
+          </div>
 
           <!-- ПромТех (1×1) -->
-          <a href="https://www.rsatu.ru/pish/promteh/" target="_blank" rel="noopener noreferrer" class="lab-card reveal">
-            <div class="lab-card__image">
-              <img src="/src/images/photos/promteh.png" alt="ПромТех">
+          <div class="lab-card reveal" data-flip>
+            <div class="lab-card__inner">
+              <div class="lab-card__front">
+                <div class="lab-card__image">
+                  <img src="/src/images/photos/promteh.png" alt="ПромТех">
+                </div>
+                <div class="lab-card__overlay">
+                  <h3 class="lab-card__title">ПромТех</h3>
+                  <!-- <p class="lab-card__desc">Центр разработки производственных технологий</p> -->
+                </div>
+              </div>
+              <div class="lab-card__back">
+                <h3 class="lab-card__back-title">ПромТех</h3>
+                <p class="lab-card__back-desc">
+                  Центр разработки производственных технологий.
+                </p>
+                <a href="https://www.rsatu.ru/pish/promteh/" target="_blank" rel="noopener noreferrer" class="lab-card__back-btn">
+                  Подробнее →
+                </a>
+              </div>
             </div>
-            <div class="lab-card__overlay">
-              <h3 class="lab-card__title">ПромТех</h3>
-              <p class="lab-card__desc">Центр разработки производственных технологий</p>
-            </div>
-          </a>
+          </div>
 
           <!-- ПромИТ (2×1) -->
-          <a href="https://www.rsatu.ru/pish/promit/" target="_blank" rel="noopener noreferrer" class="lab-card lab-card--wide reveal">
-            <div class="lab-card__image">
-              <img src="/src/images/photos/promit.jpg" alt="ПромИТ">
+          <div class="lab-card lab-card--wide reveal" data-flip>
+            <div class="lab-card__inner">
+              <div class="lab-card__front">
+                <div class="lab-card__image">
+                  <img src="/src/images/photos/promit.jpg" alt="ПромИТ">
+                </div>
+                <div class="lab-card__overlay">
+                  <h3 class="lab-card__title">ПромИТ</h3>
+                  <!-- <p class="lab-card__desc">Интеллектуальные системы и робототехника</p> -->
+                </div>
+              </div>
+              <div class="lab-card__back">
+                <h3 class="lab-card__back-title">ПромИТ</h3>
+                <p class="lab-card__back-desc">
+                  Лаборатория интеллектуальных систем, машинного зрения и ИИ.
+                </p>
+                <a href="https://www.rsatu.ru/pish/promit/" target="_blank" rel="noopener noreferrer" class="lab-card__back-btn">
+                  Подробнее →
+                </a>
+              </div>
             </div>
-            <div class="lab-card__overlay">
-              <h3 class="lab-card__title">ПромИТ</h3>
-              <p class="lab-card__desc">Интеллектуальные системы и робототехника</p>
-            </div>
-          </a>
+          </div>
 
           <!-- Стенд (1×1) -->
-          <a href="https://www.rsatu.ru/pish/stend/" target="_blank" rel="noopener noreferrer" class="lab-card reveal">
-            <div class="lab-card__image">
-              <img src="/src/images/photos/stend.jpg" alt="Стенд">
+          <div class="lab-card reveal" data-flip>
+            <div class="lab-card__inner">
+              <div class="lab-card__front">
+                <div class="lab-card__image">
+                  <img src="/src/images/photos/stend.jpg" alt="Стенд">
+                </div>
+                <div class="lab-card__overlay">
+                  <h3 class="lab-card__title">Стенд</h3>
+                  <!-- <p class="lab-card__desc">Экспериментальные исследования двигателей</p> -->
+                </div>
+              </div>
+              <div class="lab-card__back">
+                <h3 class="lab-card__back-title">Стенд</h3>
+                <p class="lab-card__back-desc">
+                  Испытания газотурбинных двигателей и анализ эффективности.
+                </p>
+                <a href="https://www.rsatu.ru/pish/stend/" target="_blank" rel="noopener noreferrer" class="lab-card__back-btn">
+                  Подробнее →
+                </a>
+              </div>
             </div>
-            <div class="lab-card__overlay">
-              <h3 class="lab-card__title">Стенд</h3>
-              <p class="lab-card__desc">Экспериментальные исследования двигателей</p>
-            </div>
-          </a>
+          </div>
 
           <!-- Дронлаб (1×1) -->
-          <a href="https://www.rsatu.ru/pish/dronlab/" target="_blank" rel="noopener noreferrer" class="lab-card reveal">
-            <div class="lab-card__image">
-              <img src="/src/images/photos/dronlab.jpg" alt="Дронлаб">
+          <div class="lab-card reveal" data-flip>
+            <div class="lab-card__inner">
+              <div class="lab-card__front">
+                <div class="lab-card__image">
+                  <img src="/src/images/photos/dronlab.jpg" alt="Дронлаб">
+                </div>
+                <div class="lab-card__overlay">
+                  <h3 class="lab-card__title">Дронлаб</h3>
+                  <!-- <p class="lab-card__desc">Лаборатория беспилотных технологий</p> -->
+                </div>
+              </div>
+              <div class="lab-card__back">
+                <h3 class="lab-card__back-title">Дронлаб</h3>
+                <p class="lab-card__back-desc">
+                  Пилотирование БПЛА в полётном кубе и работа в симуляторах.
+                </p>
+                <a href="https://www.rsatu.ru/pish/dronlab/" target="_blank" rel="noopener noreferrer" class="lab-card__back-btn">
+                  Подробнее →
+                </a>
+              </div>
             </div>
-            <div class="lab-card__overlay">
-              <h3 class="lab-card__title">Дронлаб</h3>
-              <p class="lab-card__desc">Лаборатория беспилотных технологий</p>
-            </div>
-          </a>
+          </div>
+
+        </div>
 
         </div>
       </div>
@@ -458,7 +487,7 @@
 
           <!-- Сетка карточек мероприятий (заполняется из JS) -->
           <div class="calendar__grid" id="calendarGrid">
-            <!-- Карточки генерируются автоматически -->
+
           </div>
 
         </div>
@@ -518,9 +547,7 @@
         <article class="filmstrip__frame">
           <img src="/src/images/photos/open-day-11.jpg" alt="фото 11" class="filmstrip__img" loading="lazy">
         </article>
-
-        
-        
+                
         <!-- ссылка на альбом -->
         <div class="filmstrip__frame filmstrip__frame--more">
           <a href="https://vk.ru/album-38910517_309429966" class="filmstrip__more-link">
@@ -532,6 +559,61 @@
       </div>
     </section>
 
+      <div class="partners">
+        <div class="partners-container">
+          <div class="partners-header">
+            <h3 class="partners-title">Индустриальные партнёры</h3>
+          </div>
+
+          <div class="partners-grid">
+            
+            <div class="partner">
+              <img src="/src/images/partners/odk-saturn.svg" alt="ОДК-Сатурн" class="partner-img">
+            </div>
+
+            <div class="partner">
+              <img src="/src/images/partners/odk.svg" alt="ОДК" class="partner-img">
+            </div>
+
+            <div class="partner">
+              <img src="/src/images/partners/rzp.svg" alt="Рыбинский завод приборостроения" class="partner-img">
+            </div>
+
+            <div class="partner">
+              <img src="/src/images/partners/npc-bas-yao.svg" alt="НПЦ БАС ЯО" class="partner-img">
+            </div>
+
+            <div class="partner">
+              <img src="/src/images/partners/npo-krista.svg" alt="НПО Криста" class="partner-img">
+            </div>
+
+            <div class="partner">
+              <img src="/src/images/partners/pish-horizontal.svg" alt="" class="partner-img">
+            </div>
+
+            <div class="partner">
+              <img src="/src/images/partners/rostec.svg" alt="" class="partner-img">
+            </div>
+
+            <div class="partner">
+              <img src="/src/images/partners/russkaya-mekhanika.svg" alt="" class="partner-img">
+            </div>
+
+            <div class="partner">
+              <img src="/src/images/partners/sberenergo-development-raster.png" alt="" class="partner-img">
+            </div>
+
+            <div class="partner">
+              <img src="/src/images/partners/sber.svg" alt="" class="partner-img">
+            </div>
+
+            <div class="partner">
+              <img src="/src/images/partners/vtb.svg" alt="" class="partner-img">
+            </div>
+          </div>
+           
+        </div>
+      </div>
     
     <!--
     <section class="signup" id="signup" aria-label="Запись на экскурсию">
@@ -685,8 +767,8 @@
 
   </main>
 
-
-    <!-- ПОДВАЛ -->
+  
+   <!-- ПОДВАЛ -->
   <footer class="footer">
     <div class="footer__container">
       
@@ -746,11 +828,9 @@
 
 
     </div>
-
     <div class="footer__bottom">
       © РГАТУ имени П.А. Соловьева, 2026
     </div>
-
   </footer>
 
   <!-- просмотр фото -->

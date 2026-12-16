@@ -19,10 +19,10 @@
   }
 
   .labs__subtitle {
-    @apply font-sans text-lg text-gray-600 leading-relaxed;
+    @apply font-sans text-xl text-gray-600 leading-relaxed;
   }
 
-  /* сетка */
+  /* Сетка */
   .labs__mosaic {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -31,11 +31,13 @@
   }
 
   .lab-card {
-    @apply relative block overflow-hidden shadow-sm
+    @apply relative block overflow-hidden shadow-sm cursor-pointer
       hover:shadow-2xl transition-all duration-300;
-      transition-property: transform, filter, opacity, box-shadow;
+    transition-property: transform, filter, opacity, box-shadow;
+    perspective: 1000px;
   }
 
+  /* Затемнение соседних */
   .labs__mosaic:has(.lab-card:hover) .lab-card:not(:hover) {
     filter: brightness(0.4) grayscale(0.5);
     opacity: 0.6;
@@ -44,9 +46,35 @@
   .labs__mosaic .lab-card:hover {
     transform: scale(1.05);
     z-index: 10;
-    /*overflow: visible;*/
   }
 
+  .lab-card__inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.7s ease;
+    transform-style: preserve-3d;
+  }
+
+  .lab-card.is-flipped .lab-card__inner {
+    transform: rotateY(180deg);
+  }
+
+  .lab-card__front,
+  .lab-card__back {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+
+  .lab-card__front {
+    @apply bg-white;
+  }
 
   .lab-card__image {
     @apply absolute inset-0;
@@ -57,47 +85,61 @@
   }
 
   .lab-card:hover .lab-card__image img {
-    @apply scale-110;
+    transform: scale(1.1);
   }
 
   .lab-card__overlay {
     @apply absolute inset-0 flex flex-col justify-end p-6
-      
-      opacity-0 hover:opacity-100 transition-opacity duration-300;
+    opacity-0 hover:opacity-100 transition-opacity duration-300;
   }
 
   .lab-card__title {
-    @apply font-sans text-2xl font-bold text-white mb-2;
+    @apply font-sans text-xl sm:text-2xl md:text-4xl font-bold text-white mb-2;
   }
 
   .lab-card__desc {
     @apply font-sans text-sm text-white/90 leading-snug;
   }
 
+  .lab-card__back {
+    @apply bg-white p-6 flex flex-col justify-between;
+    transform: rotateY(180deg);
+  }
 
-  /* Большая: 2 колонки × 2 ряда */
+  .lab-card__back-title {
+    @apply font-sans text-2xl font-bold text-brand-dark mb-4;
+  }
+
+  .lab-card__back-desc {
+    @apply font-sans text-sm text-gray-600 leading-relaxed mb-6 flex-1;
+  }
+
+  .lab-card__back-btn {
+    @apply inline-block font-sans text-xs font-bold uppercase tracking-wider
+           text-brand-teal hover:text-brand-dark
+           no-underline transition-colors duration-200;
+  }
+ 
+  /* Размеры карточек */
   .lab-card--large {
     grid-column: span 2;
     grid-row: span 2;
   }
 
-  /* Высокая: 1 колонка × 2 ряда */
   .lab-card--tall {
     grid-column: span 1;
     grid-row: span 2;
   }
 
-  /* Широкая: 2 колонки × 1 ряд */
   .lab-card--wide {
     grid-column: span 2;
     grid-row: span 1;
   }
 
-  /* планшеты (2 колонки) */
   @media (max-width: 1024px) {
     .labs__mosaic {
       grid-template-columns: repeat(2, 1fr);
-      grid-auto-rows: 180px;
+      grid-auto-rows: 200px;
     }
 
     .lab-card--large {
@@ -114,21 +156,6 @@
       grid-column: span 2;
       grid-row: span 1;
     }
-  }
-
-  /* мобильные (1 колонка) */
-  @media (max-width: 640px) {
-    .labs__mosaic {
-      grid-template-columns: 1fr;
-      grid-auto-rows: 200px;
-    }
-
-    .lab-card--large,
-    .lab-card--tall,
-    .lab-card--wide {
-      grid-column: span 1;
-      grid-row: span 1;
-    }
 
     .lab-card__overlay {
       opacity: 1;
@@ -142,7 +169,40 @@
     .labs__mosaic .lab-card:hover {
       transform: none;
       z-index: auto;
-      overflow: hidden;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .labs__mosaic {
+      grid-template-columns: 1fr;
+      grid-auto-rows: 220px;
+    }
+
+    .lab-card--large,
+    .lab-card--tall,
+    .lab-card--wide {
+      grid-column: span 1;
+      grid-row: span 1;
+    }
+
+    .lab-card__overlay {
+      opacity: 1;
+    }
+
+    .lab-card__back {
+      @apply p-4;
+    }
+
+    .lab-card__back-title {
+      @apply text-xl mb-2;
+    }
+
+    .lab-card__back-desc {
+      @apply text-xs mb-4;
+    }
+
+    .lab-card__back-btn {
+      @apply text-xs;
     }
   }
 }
