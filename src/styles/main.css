@@ -11,6 +11,8 @@
 @import "./blocks/calendar.css";
 @import "./blocks/labs.css";
 @import "./blocks/partners.css"; 
+@import "./blocks/split.css"; 
+
 
 @theme {
   /* Фирменные цвета */

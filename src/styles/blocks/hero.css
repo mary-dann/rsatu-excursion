@@ -9,6 +9,7 @@
 
   .hero__bg-img {
     @apply w-full h-full object-cover;
+    transform: scale(1.4);
   }
 
   /* Затемнение поверх фото для читаемости текста */

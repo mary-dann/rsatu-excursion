@@ -1,0 +1,29 @@
+@layer components {
+  .divider {
+    @apply relative overflow-hidden;
+    min-height: 300px;
+  }
+
+  .divider__bg {
+    @apply absolute inset-0 w-full h-full;
+  }
+
+  .divider__bg .jarallax-img {
+    @apply relative inset-0 w-full h-full object-cover;
+  }
+
+  .divider__overlay {
+    @apply absolute inset-0 bg-brand-dark/60;
+    z-index: 2;
+  }
+
+  .divider__content {
+    @apply relative z-10 flex items-center justify-center;
+    min-height: 600px;
+    padding: 60px 20px;
+  }
+
+  .divider__title {
+    @apply font-sans font-bold text-3xl md:text-4xl text-white text-center uppercase;
+  }
+}

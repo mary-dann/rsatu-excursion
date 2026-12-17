@@ -12,6 +12,29 @@ import { initLabCardFlip } from './modules/labs.js';
 import { initPartnersCarousel } from './modules/partners.js';
 import { initAboutAnimations } from './modules/about.js';
 
+import { jarallax } from 'jarallax';
+import 'jarallax/dist/jarallax.min.css';
+
+jarallax(document.querySelectorAll('.jarallax'), { speed: 0.3 });
+
+const initDividerParallax = () => {
+
+  const dividers = document.querySelectorAll('.divider .jarallax');
+  
+  dividers.forEach((divider) => {
+    if (isMobile()) {
+      const img = divider.querySelector('.jarallax-img');
+      if (img) img.style.transform = 'scale(1)';
+      return;
+    }
+
+    jarallax(divider, {
+      type: 'scale',
+      speed: 0.3,
+    });
+  });
+};
+
 document.addEventListener('DOMContentLoaded', () => {
   const burger = document.getElementById('burger');
   const nav = document.getElementById('nav');
@@ -250,7 +273,15 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  
+  const hero = document.querySelector('.hero.jarallax');
+  if (hero) {
+    jarallax(hero, {
+      type: 'scale',
+      speed: 0.1, 
+    });
+  }
+ 
+
   initLightbox();   
   initFaqAccordion();
   initRevealAnimations(); 
@@ -258,4 +289,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initLabCardFlip();
   initPartnersCarousel();
   initAboutAnimations();
+  initDividerParallax
 });
