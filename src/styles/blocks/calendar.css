@@ -109,4 +109,49 @@
           hover:text-brand-blue
           no-underline transition-colors duration-200;
   }
+
+  /* Фильтрация */
+  .calendar__filters {
+    @apply flex flex-wrap justify-center gap-3 mb-10;
+  }
+
+  .calendar__chip {
+    @apply px-5 py-2.5 rounded-full 
+          font-sans text-sm font-medium
+          bg-brand-light/20 text-brand-dark
+          border-2 border-transparent
+          cursor-pointer
+          transition-all duration-200
+          hover:bg-brand-teal/20 hover:border-brand-teal;
+  }
+
+  .calendar__chip--active {
+    @apply bg-brand-teal text-white border-brand-teal;
+  }
+
+  .calendar__chip--active:hover {
+    @apply bg-brand-dark border-brand-dark;
+  }
+
+  /* Скрытая карточка */
+  .calendar-card--hidden {
+    display: none !important;
+  }
+
+  /* появление карточки */
+  .calendar-card {
+    animation: cardFadeIn 0.4s ease;
+  }
+
+  @keyframes cardFadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
 }
