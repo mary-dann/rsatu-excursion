@@ -12,6 +12,7 @@
 @import "./blocks/labs.css";
 @import "./blocks/partners.css"; 
 @import "./blocks/split.css"; 
+@import "./blocks/marquee.css"; 
 
 
 @theme {
