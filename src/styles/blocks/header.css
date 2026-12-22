@@ -1,6 +1,6 @@
 @layer components{
   .header {
-    @apply fixed inset-x-0 top-0 z-30 bg-brand-dark border-b border-brand-dark/10;
+    @apply fixed inset-x-0 top-0 z-150 bg-brand-dark border-b border-brand-dark/10;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     will-change: transform;
   }
@@ -9,13 +9,13 @@
     @apply -translate-y-full;
   }
 
-  .header.is-scrolled {
+  /* .header.is-scrolled { тень у шапки при скроле
     @apply shadow-lg;
-  }
+  } */
 
-  .header.is-open {
+  /* .header.is-open {
     @apply z-50;
-  }
+  } */
 
   @media (prefers-reduced-motion: reduce) {
     .header {
@@ -24,7 +24,7 @@
   }
 
   .header__container {
-    @apply mx-auto flex max-w-7xl items-center justify-between gap-8 px-6 min-h-[72px];
+    @apply mx-auto flex max-w-7xl items-center justify-between gap-8 px-6 min-h-[56px];
   }
 
   .header__logo {

@@ -1,7 +1,7 @@
 import '../styles/main.css';
 
-import flatpickr from 'flatpickr';
-import { Russian } from 'flatpickr/dist/l10n/ru.js';
+// import flatpickr from 'flatpickr';
+// import { Russian } from 'flatpickr/dist/l10n/ru.js';
 import 'flatpickr/dist/flatpickr.css';
 import { initInteractiveCalendar } from './modules/calendar.js';
 
@@ -15,11 +15,51 @@ import { initAboutAnimations } from './modules/about.js';
 import { jarallax } from 'jarallax';
 import 'jarallax/dist/jarallax.min.css';
 
+const isMobile = () => {
+  return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)
+      || window.innerWidth < 768;
+};
+
+const initScrollProgress = () => {
+  const progressBar = document.getElementById('scrollProgress');
+  if (!progressBar) return;
+
+  const runner = document.createElement('div');
+  runner.className = 'scroll-progress__runner';
+  runner.style.background = '#0d9488'; 
+  progressBar.appendChild(runner);
+
+  const plane = document.createElement('div');
+  plane.className = 'scroll-progress__plane';
+  progressBar.appendChild(plane);
+
+  const updateProgress = () => {
+    const scrollTop = window.scrollY;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = docHeight > 0 ? scrollTop / docHeight : 0;
+
+    runner.style.transform = `scaleX(${progress})`;
+    plane.style.left = `${progress * 100}%`;
+  };
+
+  let ticking = false;
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      requestAnimationFrame(() => {
+        updateProgress();
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }, { passive: true });
+
+  updateProgress();
+};
+
 jarallax(document.querySelectorAll('.jarallax'), { speed: 0.3 });
 
 const initDividerParallax = () => {
-
-  const dividers = document.querySelectorAll('.divider .jarallax');
+  const dividers = document.querySelectorAll('.divider.jarallax');
   
   dividers.forEach((divider) => {
     if (isMobile()) {
@@ -42,7 +82,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const footerEl = document.querySelector('.footer');
   const root = document.documentElement;
 
-  // Измеряем высоту шапки и подвала
   const setChromeHeights = () => {
     if (headerEl) root.style.setProperty('--header-height', `${headerEl.offsetHeight}px`);
     if (footerEl) root.style.setProperty('--footer-height', `${footerEl.offsetHeight}px`);
@@ -54,7 +93,6 @@ document.addEventListener('DOMContentLoaded', () => {
     document.fonts.ready.then(setChromeHeights);
   }
 
-  // Мобильное меню 
   if (burger && nav) {
     const toggleMenu = (open) => {
       const isOpen = open ?? !nav.classList.contains('is-open');
@@ -62,15 +100,6 @@ document.addEventListener('DOMContentLoaded', () => {
       burger.setAttribute('aria-expanded', String(isOpen));
       burger.setAttribute('aria-label', isOpen ? 'Закрыть меню' : 'Открыть меню');
       document.body.classList.toggle('overflow-hidden', isOpen);
-
-      
-
-      if (isOpen) {
-        headerEl.style.zIndex = '9999';
-        headerEl.classList.remove('is-hidden');
-      } else {
-        headerEl.style.zIndex = '';
-      }
 
       setTimeout(setChromeHeights, 50);
     };
@@ -96,66 +125,24 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Автоскрытие шапки 
-  let lastScrollY = window.scrollY;
-  let ticking = false;
+  window.addEventListener('scroll', () => {
+    headerEl?.classList.toggle('is-scrolled', window.scrollY > 10);
+  }, { passive: true });
 
-  const updateHeader = () => {
-    if (nav?.classList.contains('is-open')) {
-      ticking = false;
-      return;
-    }
-
-    const currentScrollY = window.scrollY;
-    const delta = currentScrollY - lastScrollY;
-    const nearTop = currentScrollY < 100;
-
-    if (nearTop) {
-      headerEl?.classList.remove('is-hidden');
-    } else if (delta > 5) {
-      headerEl?.classList.add('is-hidden');
-    } else if (delta < -5) {
-      headerEl?.classList.remove('is-hidden');
-    }
-
-    headerEl?.classList.toggle('is-scrolled', currentScrollY > 10);
-    lastScrollY = currentScrollY;
-    ticking = false;
-  };
-
-  window.addEventListener(
-    'scroll',
-    () => {
-      if (!ticking) {
-        requestAnimationFrame(updateHeader);
-        ticking = true;
-      }
-    },
-    { passive: true }
-  );
-  updateHeader();
-
-
-  // Переключение категорий в меню
   const categoryBtns = document.querySelectorAll('.header__nav-categories');
   const categoryContents = document.querySelectorAll('.header__category-content');
 
   categoryBtns.forEach(btn => {
     btn.addEventListener('click', () => {
       const category = btn.dataset.category;
-
-      // Переключаем активную кнопку
       categoryBtns.forEach(b => b.classList.remove('is-active'));
       btn.classList.add('is-active');
-
-      // Переключаем контент
       categoryContents.forEach(content => content.classList.remove('is-active'));
       const target = document.getElementById(`category-${category}`);
       if (target) target.classList.add('is-active');
     });
   });
 
-  // Слайдер в Hero-секции 
   const slider = document.getElementById('hero-slider');
   if (slider) {
     const slides = slider.querySelectorAll('.hero__slide');
@@ -171,9 +158,7 @@ document.addEventListener('DOMContentLoaded', () => {
       slides.forEach((s) => s.classList.remove('is-active'));
       slides[index].classList.add('is-active');
       currentSlide = index;
-      setTimeout(() => {
-        isAnimating = false;
-      }, 700);
+      setTimeout(() => { isAnimating = false; }, 700);
     };
 
     const nextSlide = () => goToSlide((currentSlide + 1) % slides.length);
@@ -185,14 +170,8 @@ document.addEventListener('DOMContentLoaded', () => {
     };
     const stopAutoPlay = () => clearInterval(slideInterval);
 
-    btnNext?.addEventListener('click', (e) => {
-      e.stopPropagation();
-      nextSlide();
-    });
-    btnPrev?.addEventListener('click', (e) => {
-      e.stopPropagation();
-      prevSlide();
-    });
+    btnNext?.addEventListener('click', (e) => { e.stopPropagation(); nextSlide(); });
+    btnPrev?.addEventListener('click', (e) => { e.stopPropagation(); prevSlide(); });
 
     slider.addEventListener('mouseenter', stopAutoPlay);
     slider.addEventListener('mouseleave', startAutoPlay);
@@ -220,16 +199,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
     slider.addEventListener('mousedown', handleDragStart);
     slider.addEventListener('mouseup', handleDragEnd);
-    slider.addEventListener('mouseleave', () => {
-      isDragging = false;
-    });
+    slider.addEventListener('mouseleave', () => { isDragging = false; });
     slider.addEventListener('touchstart', handleDragStart, { passive: true });
     slider.addEventListener('touchend', handleDragEnd);
 
     startAutoPlay();
   }
 
-  // Прокрутка плёнки кнопками 
   const filmTrack = document.getElementById('filmTrack');
   const filmPrev = document.getElementById('filmPrev');
   const filmNext = document.getElementById('filmNext');
@@ -260,7 +236,6 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('resize', updateButtons);
   }
 
-  // Плавная прокрутка к якорям
   document.querySelectorAll('a[href^="#"]').forEach((link) => {
     link.addEventListener('click', (e) => {
       const targetId = link.getAttribute('href');
@@ -277,17 +252,18 @@ document.addEventListener('DOMContentLoaded', () => {
   if (hero) {
     jarallax(hero, {
       type: 'scale',
-      speed: 0.1, 
+      speed: 0.1,
     });
   }
- 
 
-  initLightbox();   
+  initLightbox();
   initFaqAccordion();
-  initRevealAnimations(); 
+  initRevealAnimations();
   initInteractiveCalendar();
   initLabCardFlip();
   initPartnersCarousel();
   initAboutAnimations();
-  initDividerParallax
+  initDividerParallax();
+
+  initScrollProgress();
 });
