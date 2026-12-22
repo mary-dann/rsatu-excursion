@@ -1,16 +1,46 @@
 @layer components {
   .hero {
-    @apply relative w-full h-screen overflow-hidden z-0 relative z-30;
+    @apply relative w-full h-screen overflow-hidden;
   }
 
-  .hero__bg {
+  /* .hero__bg {
     @apply absolute inset-0 w-full h-full;
   }
 
   .hero__bg-img {
     @apply w-full h-full object-cover;
     transform: scale(1.4);
-  }
+  } */
+
+
+
+.hero__bg {
+  @apply absolute inset-0 w-full h-full;
+  overflow: hidden;
+}
+
+/* Видео вместо картинки */
+.hero__video {
+  @apply absolute inset-0 w-full h-full;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Fallback-картинка (если видео не загрузилось) */
+.hero__video img {
+  @apply absolute inset-0 w-full h-full object-cover;
+}
+
+.hero__overlay {
+  @apply absolute inset-0 bg-brand-dark/50;
+  z-index: 2;
+}
+
+.hero__content {
+  @apply relative z-10 flex flex-col items-center justify-center
+         h-full text-center text-white px-4;
+  min-height: 100vh;
+}
 
   /* Затемнение поверх фото для читаемости текста */
   .hero__overlay {
@@ -23,7 +53,7 @@
   }
 
   .hero__title {
-    @apply font-sans font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white leading-[0.95] mb-8 uppercase;
+    @apply font-sans font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-brand-light leading-[0.95] mb-8 uppercase;
   }
 
   .hero__subtitle {

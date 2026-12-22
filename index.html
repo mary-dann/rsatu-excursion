@@ -171,18 +171,34 @@
   
   
   <main>
-    <section class="hero jarallax" id="hero" aria-label="Главный экран">
+    <!-- <section class="hero jarallax" id="hero" aria-label="Главный экран">
       <div class="hero__bg">
         <img src="/src/images/photos/rgatu.jpg" alt="РГАТУ" class="hero__bg-img jarallax-img" loading="eager">
         <div class="hero__overlay"></div>
-      </div>
+      </div> -->
 
-      
+      <section class="hero" id="hero" aria-label="Главный экран">
+        <div class="hero__bg">
+          
+          <!-- Видео фон -->
+          <video 
+            class="hero__video"
+            autoplay 
+            muted 
+            loop 
+            playsinline
+            poster="/src/images/photos/rgatu.jpg">
+            <source src="/src/video/rsatu.mp4" type="video/mp4">
+        <!--  <source src="/src/video/hero.webm" type="video/webm"> -->
+            <img src="/src/images/photos/rgatu.jpg" alt="РГАТУ" class="hero__bg-img ">
+          </video>
+          
+          <div class="hero__overlay"></div>
+        </div>
       
       <div class="hero__content">
         <p class="hero__subtitle">РГАТУ имени П.А. Соловьева приглашает</p>
         <h1 class="hero__title">Экскурсии<br>для школьников</h1>
-        <p class="hero__subtitle">Побывай в лабораториях, познакомься со студентами и почувствуй атмосферу университета</p>
         <a href="#signup" class="hero__cta">Записаться на экскурсию</a>
       </div>
       
@@ -299,40 +315,20 @@
     </section>
 
 
-    <!-- Бегущая строка -->
-    <div class="marquee marquee--fast">
-      <div class="marquee__track">
-        <div class="marquee__content">
-          <span class="marquee__text">Экскурсии в лаборатории</span>
-          <span class="marquee__separator"> </span>
-          <span class="marquee__text">Мастер-классы</span>
-          <span class="marquee__separator"> </span>
-          <span class="marquee__text">Встречи с преподавателями</span>
-          <span class="marquee__separator"> </span>
-          <span class="marquee__text">Знакомство со студентами</span>
-          <span class="marquee__separator"> </span>
-        </div>
-        <div class="marquee__content">
-          <span class="marquee__text">Экскурсии в лаборатории</span>
-          <span class="marquee__separator"> </span>
-          <span class="marquee__text">Мастер-классы</span>
-          <span class="marquee__separator"> </span>
-          <span class="marquee__text">Встречи с преподавателями</span>
-          <span class="marquee__separator"> </span>
-          <span class="marquee__text">Знакомство со студентами</span>
-          <span class="marquee__separator"> </span>
-        </div>
-      </div>
-    </div>
-
-
     <section class="jarallax divider">
       <img class="jarallax-img" src="/src/images/photos/open-day-7.jpg" alt="">
       
       <div class="divider__overlay"></div>
       
       <div class="divider__content">
-        <h2 class="divider__title">Лаборатории</h2>
+        <div class="divider__text-group reveal reveal--up">
+          <h2 class="divider__title">Дуальные лаборатории</h2> 
+          <h2 class="divider__title">передовой инженерной школы</h2> 
+        
+          <p class="divider__subtitle">
+            Это современные пространства, где теория встречается с практикой
+          </p>
+        </div>
       </div>
     </section>
 
@@ -340,13 +336,13 @@
     <section class="labs" id="labs" aria-label="Лаборатории университета">
       <div class="labs__container">
         
-        <div class="labs__header">
+        <!-- <div class="labs__header">
           <h2 class="labs__title reveal reveal--up">Дуальные лаборатории</h2>
           <h2 class="labs__title reveal reveal--up">передовой инженерной школы</h2>
           <p class="labs__subtitle reveal reveal--up">
             Современные пространства, где теория встречается с практикой
           </p>
-        </div>
+        </div> -->
 
         <div class="labs__mosaic">
   
@@ -523,6 +519,52 @@
         </div>
       </div>
     </section>
+
+    <div class="marquee marquee--slow">
+      <div class="marquee__track">
+        <div class="marquee__content">
+          <span class="marquee__text">Экскурсии в лаборатории</span>
+          <span class="marquee__separator"> </span>
+          <span class="marquee__text">Встречи с преподавателями</span>
+          <span class="marquee__separator"> </span>
+          <span class="marquee__text">Знакомство со студентами</span>
+          <span class="marquee__separator"> </span>
+        </div>
+        <div class="marquee__content">
+          <span class="marquee__text">Экскурсии в лаборатории</span>
+          <span class="marquee__separator"> </span>
+          <span class="marquee__text">Встречи с преподавателями</span>
+          <span class="marquee__separator"> </span>
+          <span class="marquee__text">Знакомство со студентами</span>
+          <span class="marquee__separator"> </span>
+        </div>
+      </div>
+    </div>
+    <div class="marquee marquee--reverse marquee--fast">
+      <div class="marquee__track">
+        <div class="marquee__content">
+          <span class="marquee__text">Экскурсии</span>
+          <span class="marquee__separator"> </span>
+          <span class="marquee__text">Мастер-классы</span>
+          <span class="marquee__separator"> </span>
+          <span class="marquee__text">Лекции</span>
+          <span class="marquee__separator"> </span>
+          <span class="marquee__text">Информация для родителей</span>
+          <span class="marquee__separator"> </span>
+        </div>
+        <div class="marquee__content">
+          <span class="marquee__text">Экскурсии</span>
+          <span class="marquee__separator"> </span>
+          <span class="marquee__text">Мастер-классы</span>
+          <span class="marquee__separator"> </span>
+          <span class="marquee__text">Лекции</span>
+          <span class="marquee__separator"> </span>
+          <span class="marquee__text">Информация для родителей</span>
+          <span class="marquee__separator"> </span>
+        </div>
+      </div>
+    </div>
+
     
     <!-- Календарь мероприятий -->
       <section class="calendar" id="calendar" aria-label="Мероприятия">

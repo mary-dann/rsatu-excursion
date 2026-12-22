@@ -4,8 +4,9 @@
   }
 
   .marquee__track {
-    @apply flex whitespace-nowrap;
+    @apply flex whitespace-nowrap ;
     animation: marquee 30s linear infinite;
+    
   }
 
   .marquee__content {
@@ -37,7 +38,7 @@
 
   /* Разная скорость */
   .marquee--slow .marquee__track {
-    animation-duration: 45s;
+    animation-duration: 12s;
   }
 
   .marquee--fast .marquee__track {

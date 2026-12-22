@@ -56,6 +56,24 @@ const initScrollProgress = () => {
   updateProgress();
 };
 
+const initHeroVideo = () => {
+  const video = document.querySelector('.hero__video');
+  if (!video) return;
+
+  // Замедление видео
+  video.playbackRate = 0.7;
+
+  // На мобильных — отключаем видео, показываем фото
+  if (isMobile()) {
+    video.pause();
+    video.removeAttribute('autoplay');
+    video.style.display = 'none';
+    
+    const img = video.querySelector('img');
+    if (img) img.style.display = 'block';
+  }
+};
+
 jarallax(document.querySelectorAll('.jarallax'), { speed: 0.3 });
 
 const initDividerParallax = () => {
@@ -248,13 +266,13 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  const hero = document.querySelector('.hero.jarallax');
-  if (hero) {
-    jarallax(hero, {
-      type: 'scale',
-      speed: 0.1,
-    });
-  }
+  // const hero = document.querySelector('.hero.jarallax');
+  // if (hero) {
+  //   jarallax(hero, {
+  //     type: 'scale',
+  //     speed: 0.1,
+  //   });
+  // }
 
   initLightbox();
   initFaqAccordion();
@@ -266,4 +284,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initDividerParallax();
 
   initScrollProgress();
+  initHeroVideo();
 });

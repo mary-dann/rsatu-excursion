@@ -22,8 +22,16 @@
     min-height: 600px;
     padding: 60px 20px;
   }
-
+  
+  .divider__text-group {
+    @apply flex flex-col items-center gap-4;
+    max-width: 800px;
+  }
   .divider__title {
     @apply font-sans font-bold text-3xl md:text-4xl text-white text-center uppercase;
+  }
+
+  .divider__subtitle {
+    @apply font-sans text-lg md:text-xl text-white/80 text-center leading-relaxed;
   }
 }
