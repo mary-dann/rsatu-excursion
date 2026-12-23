@@ -1,72 +1,90 @@
 @layer components {
-  .faq-page {
-    @apply bg-brand-light py-16 md:py-24;
+  .faq {
+    @apply w-full  py-20 md:py-28;
   }
 
-  .faq-page__container {
-    @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+  .faq__container {
+    @apply max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8;
   }
 
-  .faq-page__title {
-    @apply font-mono font-bold text-3xl md:text-5xl text-brand-dark mb-12 mt-12;
+  .faq__title {
+    @apply font-sans font-bold text-3xl sm:text-4xl md:text-5xl text-brand-dark mb-12 text-center uppercase;
   }
 
+  .faq__split {
+    @apply grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-16 items-start;
+  }
+
+  .faq__left {
+    @apply flex flex-col gap-8 lg:sticky lg:top-24;
+  }
+
+  /* Картинка */
+  .faq__image-wrapper {
+    @apply rounded-xl overflow-hidden aspect-[4/3] shadow-sm;
+  }
+
+  .faq__image {
+    @apply w-full h-full object-cover transition-transform duration-500;
+  }
+
+  .faq__image-wrapper:hover .faq__image {
+    transform: scale(1.03);
+  }
+
+  /* Вертикальные табы */
   .faq-tabs {
-    @apply flex gap-1 overflow-x-auto pb-2 -mx-4 px-4;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
+    @apply flex flex-col gap-3;
   }
 
-  .faq-tabs::-webkit-scrollbar {
-    display: none;
-  }
-
-  /* Кнопка категории */
   .faq-tab {
-    @apply flex-shrink-0 px-5 py-3 
-           font-mono text-sm uppercase tracking-wider
-           text-brand-light bg-transparent 
-           cursor-pointer whitespace-nowrap
-           transition-all duration-200
-           hover:text-brand-light hover:border-brand-light/60
-           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue rounded;
+    @apply w-full text-left px-5 py-4 
+           font-sans text-base font-medium text-gray-600 
+           bg-white border border-brand-light rounded-lg
+           cursor-pointer transition-all duration-200
+           hover:text-brand-teal hover:border-brand-teal/30 hover:bg-brand-teal/5
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-teal;
   }
 
-  /* Активная категория */
   .faq-tab.is-active {
-    @apply text-brand-teal font-bold border-brand-teal;
+    @apply text-brand-teal font-bold border-brand-teal bg-brand-teal/5 shadow-sm;
   }
 
+  /* Правая колонка: категории и аккордеон */
   .faq-category {
     @apply hidden;
   }
 
   .faq-category.is-active {
     @apply block;
+    animation: fadeInRight 0.3s ease-out;
+  }
+
+  @keyframes fadeInRight {
+    from { opacity: 0; transform: translateX(10px); }
+    to   { opacity: 1; transform: translateX(0); }
   }
 
   .faq-item {
-    @apply border-b border-brand-blue/50 last:border-0;
+    @apply border-b border-brand-light last:border-0 mb-2;
   }
 
-  /* Кнопка вопроса */
   .faq-item__question {
     @apply w-full flex items-center justify-between gap-4 py-5 text-left 
            font-sans text-base md:text-lg font-semibold text-brand-dark 
-           bg-transparent border-0 cursor-pointer
-           transition-colors duration-200 mb-4
-           hover:text-brand-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue rounded;
+           bg-transparent border-0 cursor-pointer rounded-lg
+           transition-colors duration-200
+           hover:text-brand-teal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-teal;
   }
 
-  /* + */
   .faq-item__icon {
     @apply flex-shrink-0 w-8 h-8 flex items-center justify-center 
-           rounded-full bg-brand-light text-brand-teal font-mono text-xl font-bold
+           rounded-full bg-brand-light text-brand-teal font-sans text-xl font-bold
            transition-all duration-300;
   }
 
   .faq-item__question[aria-expanded="true"] .faq-item__icon {
-    @apply text-white rotate-45;
+    @apply bg-brand-teal text-white rotate-45;
   }
 
   .faq-item__answer {
@@ -74,6 +92,16 @@
   }
 
   .faq-item__answer p {
-    @apply font-sans text-base leading-relaxed pb-5 pr-12;
+    @apply font-sans text-base md:text-lg text-gray-600 leading-relaxed pb-6 pr-12;
+  }
+
+  /* Адаптив для мобильных */
+  @media (max-width: 1024px) {
+    .faq__left {
+      @apply lg:static; /* Отключаем sticky на планшетах и ниже */
+    }
+    .faq__image-wrapper {
+      @apply aspect-[16/9]; /* Более плоская картинка на мобильных */
+    }
   }
 }
