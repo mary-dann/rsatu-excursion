@@ -12,7 +12,7 @@
   }
 
   .calendar__title {
-    @apply text-center uppercase font-bold text-3xl sm:text-4xl md:text-5xl text-brand-dark mb-4 leading-tight;
+    @apply  uppercase font-bold text-xl md:text-3xl text-brand-dark mb-4 leading-tight;
   }
 
   .calendar__subtitle {

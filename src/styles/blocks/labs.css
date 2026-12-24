@@ -1,6 +1,6 @@
 @layer components {
   .labs {
-    @apply w-full bg-brand-light py-16 md:py-24 relative z-10;
+    @apply w-full py-8 relative z-10;
       /* border-bottom-left-radius: 32px;
       border-bottom-right-radius: 32px;
       margin-bottom: -40px; */

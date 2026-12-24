@@ -1,6 +1,6 @@
 @layer components {
   .filmstrip {
-    @apply w-full bg-brand-light/50 py-12 md:py-20;
+    @apply w-full py-8;
   }
 
   .filmstrip__header {

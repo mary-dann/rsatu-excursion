@@ -1,14 +1,14 @@
 @layer components {
   .faq {
-    @apply w-full  py-20 md:py-28;
+    @apply w-full py-20 md:py-28;
   }
 
   .faq__container {
-    @apply max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8;
+    @apply max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 text-start;
   }
 
   .faq__title {
-    @apply font-sans font-bold text-3xl sm:text-4xl md:text-5xl text-brand-dark mb-12 text-center uppercase;
+    @apply uppercase font-bold text-xl md:text-3xl text-brand-dark mb-12 leading-tight;
   }
 
   .faq__split {

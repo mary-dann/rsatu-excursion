@@ -1,0 +1,103 @@
+@layer components {
+  .word {
+    @apply w-full mb-12;
+  }
+
+  .word__container {
+    @apply max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .word__card {
+    @apply relative flex flex-col lg:flex-row overflow-hidden rounded-4xl border-1 bg-white;
+  }
+
+  .word__left {
+    @apply relative flex-1 p-6 md:p-8 lg:p-12 bg-white;
+  }
+
+  .word__badge {
+    @apply inline-block px-5 py-2 rounded-full
+           font-sans text-xs font-bold uppercase tracking-wider
+           text-white bg-brand-blue;
+  }
+
+  .word__quote {
+    @apply relative mt-8;
+  }
+
+  /* кавычка на фоне */
+  .word__quote-mark {
+    @apply absolute -top-8 -left-4 font-serif leading-none pointer-events-none select-none;
+    font-size: 200px;
+    color: rgba(30, 64, 175, 0.08); 
+  }
+
+  .word__text {
+    @apply relative font-sans text-sm md:text-lg lg:text-xl font-semibold leading-normal text-brand-dark;
+  }
+
+ .word__right {
+    @apply relative flex flex-col items-center justify-center text-center p-10 md:p-12 bg-brand-dark;
+    color: white;
+    flex: 0 0 520px;
+    clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);
+    margin-left: -40px;
+    padding-left: 80px;
+    z-index: 2;
+  }
+
+  .word__photo-wrap {
+    @apply w-45 h-45 rounded-full overflow-hidden mb-6 border-2 border-white;
+  }
+
+  .word__photo {
+    @apply w-full h-full object-cover;
+  }
+
+  .word__right:hover  {
+    transform: scale(1.05);
+  }
+
+  /* Подпись */
+  .word__signature {
+    @apply flex flex-col gap-2;
+  }
+
+  .word__name {
+    @apply font-sans text-xl md:text-2xl font-bold uppercase tracking-wide text-white;
+  }
+
+  .word__position {
+    @apply font-sans text-sm text-white/70 leading-snug;
+  }
+
+  @media (max-width: 1024px) {
+    .word__card {
+        @apply flex-col;
+    }
+
+    .word__left {
+        @apply p-8;
+        order: 2;
+    }
+
+    .word__right {
+        @apply flex-row gap-6 text-left p-8 bg-brand-dark;
+        flex: none;
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        margin-left: 0;
+        margin-top: 0;
+        padding-left: 40px;
+        order: 1; 
+    }
+
+    .word__photo-wrap {
+        @apply w-24 h-24 mb-0 flex-shrink-0;
+    }
+
+    .word__quote-mark {
+        font-size: 140px;
+    }
+  }
+
+}

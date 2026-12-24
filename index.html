@@ -510,7 +510,8 @@
       </div>
     </section>
 
-    <div class="marquee marquee--slow">
+    <!-- Бегущая строка -->
+    <!-- <div class="marquee marquee--slow">
       <div class="marquee__track">
         <div class="marquee__content">
           <span class="marquee__text">Экскурсии в лаборатории</span>
@@ -553,9 +554,9 @@
           <span class="marquee__separator"> </span>
         </div>
       </div>
-    </div>
+    </div> -->
 
-    
+        
     <!-- Календарь мероприятий -->
       <section class="calendar" id="calendar" aria-label="Мероприятия">
         <div class="calendar__container">
@@ -594,6 +595,40 @@
 
         </div>
       </section>
+
+
+      <!-- Слово организатора -->
+    <section class="word" aria-label="Слово организатора">
+      <div class="word__container">
+        <div class="word__card">
+
+          <div class="word__left">
+            <span class="word__badge">Слово организатора</span>            
+            <div class="word__quote">
+              <div class="word__quote-mark" aria-hidden="true">"</div>
+              <p class="word__text">
+                Во время экскурсии школьники не просто ознакомились с современным оборудованием, 
+                а также увидели, как студенческие разработки превращаются в настоящие инженерные проекты. 
+                Такие встречи помогают будущим абитуриентам сделать осознанный выбор профессии и понять, 
+                что современное инженерное образование — это практика, технологии и интересные задачи 
+                уже с первых курсов
+              </p>
+            </div>
+          </div>
+
+          <div class="word__right">
+            <div class="word__photo-wrap">
+              <img src="/src/images/photos/organizer.jpg" alt="Алиса Гагарина" class="word__photo">
+            </div>
+            <div class="word__signature">
+              <span class="word__name">Алиса Гагарина</span>
+              <span class="word__position">Директор центра по работе с<br>абитуриентами «УниверСтарт»</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
 
       <!-- фото с мероприятий -->
       <section class="filmstrip" id="gallery" aria-label="Фото с прошлых экскурсий">
@@ -809,6 +844,101 @@
 
             </div>
           </div>
+        </div>
+      </section>
+
+
+      <!-- Отзывы -->
+      <section class="reviews" id="reviews" aria-label="Отзывы об экскурсиях">
+        <div class="reviews__container">
+
+          <div class="reviews__header reveal reveal--up">
+            <!-- <span class="reviews__label">Отзывы</span> -->
+            <h2 class="reviews__title">Что говорят участники</h2>
+            <p class="reviews__subtitle">
+              Школьники, родители и учителя делятся впечатлениями после посещения РГАТУ
+            </p>
+          </div>
+
+          <div class="reviews__grid">
+
+            <!-- Отзыв 1 -->
+            <article class="reviews__card reveal reveal--up">
+              <div class="reviews__quote-mark" aria-hidden="true">"</div>
+              <p class="reviews__text">текст отзыва</p>
+              <div class="reviews__author">
+                <div class="reviews__avatar">
+                  <img src="/src/images/icons/stud.svg" alt="" class="reviews__avatar-icon">
+                </div>
+                <div class="reviews__author-info">
+                  <span class="reviews__name">ФИО</span>
+                  <span class="reviews__role">Школьник, 10 класс</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Отзыв 2 -->
+            <article class="reviews__card reveal reveal--up">
+              <div class="reviews__quote-mark" aria-hidden="true">"</div>
+              <p class="reviews__text">текст отзыва</p>
+              <div class="reviews__author">
+                <div class="reviews__avatar reviews__avatar--teal">
+                  <img src="/src/images/icons/parent.svg" alt="" class="reviews__avatar-icon">
+                </div>
+                <div class="reviews__author-info">
+                  <span class="reviews__name">ФИО</span>
+                  <span class="reviews__role">Мама участника</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Отзыв 3 -->
+            <article class="reviews__card reveal reveal--up">
+              <div class="reviews__quote-mark" aria-hidden="true">"</div>
+              <p class="reviews__text">текст отзыва</p>
+              <div class="reviews__author">
+                <div class="reviews__avatar reviews__avatar--red">
+                  <img src="/src/images/icons/teacher.svg" alt="" class="reviews__avatar-icon">
+                </div>
+                <div class="reviews__author-info">
+                  <span class="reviews__name">ФИО</span>
+                  <span class="reviews__role">Учитель</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Отзыв 4 -->
+            <article class="reviews__card reveal reveal--up">
+              <div class="reviews__quote-mark" aria-hidden="true">"</div>
+              <p class="reviews__text">текст отзыва</p>
+              <div class="reviews__author">
+                <div class="reviews__avatar reviews__avatar--blue">
+                  <img src="/src/images/icons/stud.svg" alt="" class="reviews__avatar-icon">
+                </div>
+                <div class="reviews__author-info">
+                  <span class="reviews__name">ФИО</span>
+                  <span class="reviews__role">Школьник, 9 класс</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Отзыв 5 -->
+            <article class="reviews__card reveal reveal--up">
+              <div class="reviews__quote-mark" aria-hidden="true">"</div>
+              <p class="reviews__text">текст отзыва</p>
+              <div class="reviews__author">
+                <div class="reviews__avatar reviews__avatar--teal">
+                  <img src="/src/images/icons/parent.svg" alt="" class="reviews__avatar-icon">
+                </div>
+                <div class="reviews__author-info">
+                  <span class="reviews__name">ФИО</span>
+                  <span class="reviews__role">Отец участника</span>
+                </div>
+              </div>
+            </article>            
+
+          </div>
+
         </div>
       </section>
 

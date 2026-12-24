@@ -13,6 +13,9 @@
 @import "./blocks/partners.css"; 
 @import "./blocks/split.css"; 
 @import "./blocks/marquee.css"; 
+@import "./blocks/word.css"; 
+@import "./blocks/reviews.css"; 
+
 
 
 @theme {
