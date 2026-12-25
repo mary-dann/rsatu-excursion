@@ -4,7 +4,7 @@
   }
 
   .faq__container {
-    @apply max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 text-start;
+    @apply max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 text-start;
   }
 
   .faq__title {

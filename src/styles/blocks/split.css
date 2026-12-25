@@ -18,13 +18,13 @@
   }
 
   .divider__content {
-    @apply relative z-10 flex items-center justify-center;
+    @apply relative z-10 flex items-center justify-end;
     min-height: 600px;
     padding: 60px 20px;
   }
   
   .divider__text-group {
-    @apply flex flex-col items-center gap-4;
+    @apply flex flex-col items-end gap-4;
     max-width: 800px;
   }
   .divider__title {

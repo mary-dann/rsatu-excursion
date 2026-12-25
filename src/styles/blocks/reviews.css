@@ -4,12 +4,12 @@
   }
 
   .reviews__container {
-    @apply max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8;
+    @apply max-w-[1440px] text-start mx-auto px-4 sm:px-6 lg:px-8;
   }
 
   /* Заголовок секции */
   .reviews__header {
-    @apply text-center mb-12 md:mb-16;
+    @apply text-start mb-12 md:mb-16;
   }
 
   /* .reviews__label {
@@ -24,7 +24,7 @@
   }
 
   .reviews__subtitle {
-    @apply text-lg max-w-2xl mx-auto;
+    @apply text-lg text-start  mx-auto;
   }
 
   .reviews__grid {
