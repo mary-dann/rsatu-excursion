@@ -21,7 +21,7 @@
 
   /* Картинка */
   .faq__image-wrapper {
-    @apply rounded-xl overflow-hidden aspect-[4/3] shadow-sm;
+    @apply rounded-xl overflow-hidden aspect-[4/6] shadow-sm;
   }
 
   .faq__image {
@@ -70,8 +70,8 @@
   }
 
   .faq-item__question {
-    @apply w-full flex items-center justify-between gap-4 py-5 text-left 
-           font-sans text-base md:text-lg font-semibold text-brand-dark 
+    @apply w-full flex items-center justify-between gap-2 py-5 text-left 
+           font-sans text-base md:text-sm font-semibold text-brand-dark 
            bg-transparent border-0 cursor-pointer rounded-lg
            transition-colors duration-200
            hover:text-brand-teal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-teal;
@@ -92,7 +92,7 @@
   }
 
   .faq-item__answer p {
-    @apply font-sans text-base md:text-lg text-gray-600 leading-relaxed pb-6 pr-12;
+    @apply font-sans text-base md:text-sm text-gray-600 leading-relaxed pb-6 pr-12;
   }
 
   /* Адаптив для мобильных */
