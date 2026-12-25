@@ -21,7 +21,7 @@
 
   /* Картинка */
   .faq__image-wrapper {
-    @apply rounded-xl overflow-hidden aspect-[4/6] shadow-sm;
+    @apply rounded-xl overflow-hidden aspect-[5/7] shadow-sm;
   }
 
   .faq__image {
